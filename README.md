@@ -9,6 +9,7 @@ Retrieval-Augmented Generation (RAG). Built with Flask, LangChain and a vector d
 - [x] Day 1 — Flask app, chat UI, JSON API, tests
 - [x] Day 2 — Load and chunk medical documents
 - [*] Day 3 — RAG pipeline (embeddings + vector store + LLM)
+- [x] Day 5: upload a PDF medical report, get a simple summary and ask questions about it (sample in samples/)
 - [ ] Day 4 — Docker, CI (GitHub Actions), live deployment
 - [ ] Day 5 — Demo video and final README
 

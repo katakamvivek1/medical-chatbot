@@ -4,7 +4,7 @@ The chatbot "brain".
 Day 3: real RAG.
     question -> vector store finds the closest chunks
              -> Gemini writes the answer using only those chunks.
-It still returns {"answer": str, "sources": list}, so app.py doesn't change.
+Day 5: if the user uploaded a report, its text is added to the prompt.
 """
 
 from typing import Callable
@@ -34,6 +34,31 @@ Context:
 Question: {question}
 Answer:"""
 
+REPORT_PROMPT = """You are a medical information assistant helping someone understand their own medical report.
+Use the patient's report and the reference context below.
+Explain values in simple words. If the report prints a normal range, say whether the value is inside it.
+If the answer is not in the report or the context, say you don't know.
+Do not diagnose and do not suggest medicine doses. Suggest discussing the results with a doctor.
+
+Patient report:
+{report}
+
+Reference context:
+{context}
+
+Question: {question}
+Answer:"""
+
+SUMMARY_PROMPT = """You are a medical information assistant.
+Summarise this medical report in simple words for the patient, in at most 8 short bullet points.
+List each test, its value, and whether it is inside the normal range printed on the report.
+Do not diagnose and do not suggest medicine doses.
+
+Report:
+{report}
+
+Summary:"""
+
 # Takes a prompt, returns the model's text. Tests can pass a fake one.
 Generator = Callable[[str], str]
 
@@ -55,8 +80,13 @@ def get_store() -> VectorStore:
     return _store
 
 
-def get_answer(message: str, store: VectorStore | None = None, llm: Generator = generate) -> dict:
-    """Answer a question with RAG.
+def get_answer(
+    message: str,
+    store: VectorStore | None = None,
+    llm: Generator = generate,
+    report_text: str = "",
+) -> dict:
+    """Answer a question with RAG, and with the user's report if they uploaded one.
 
     Returns:
         A dict with:
@@ -67,9 +97,11 @@ def get_answer(message: str, store: VectorStore | None = None, llm: Generator = 
         store = store or get_store()
         hits = [(c, s) for c, s in store.search(message, k=TOP_K) if s >= MIN_SCORE]
     except FileNotFoundError as error:
-        return {"answer": f"Setup problem: {error}\n\n{DISCLAIMER}", "sources": []}
+        if not report_text:
+            return {"answer": f"Setup problem: {error}\n\n{DISCLAIMER}", "sources": []}
+        hits = []  # we can still answer from the report alone
 
-    if not hits:
+    if not hits and not report_text:
         return {
             "answer": "I couldn't find that in my medical sources. Try asking about "
                       f"diabetes, blood pressure, anemia or thyroid.\n\n{DISCLAIMER}",
@@ -77,6 +109,21 @@ def get_answer(message: str, store: VectorStore | None = None, llm: Generator = 
         }
 
     context = "\n\n".join(f"[{chunk.source}]\n{chunk.text}" for chunk, _ in hits)
-    answer = llm(PROMPT.format(context=context, question=message))
     sources = sorted({chunk.source for chunk, _ in hits})
+
+    if report_text:
+        prompt = REPORT_PROMPT.format(
+            report=report_text, context=context or "(none)", question=message
+        )
+        sources = ["your report"] + sources
+    else:
+        prompt = PROMPT.format(context=context, question=message)
+
+    answer = llm(prompt)
     return {"answer": f"{answer}\n\n{DISCLAIMER}", "sources": sources}
+
+
+def summarize_report(report_text: str, llm: Generator = generate) -> str:
+    """Give a short, simple summary of an uploaded report."""
+    summary = llm(SUMMARY_PROMPT.format(report=report_text))
+    return f"{summary}\n\n{DISCLAIMER}"

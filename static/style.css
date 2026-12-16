@@ -66,3 +66,9 @@ body {
   cursor: pointer;
 }
 .chat__form button:disabled { opacity: 0.6; cursor: wait; }
+
+
+
+.msg { white-space: pre-wrap; }
+.report { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 0; font-size: 14px; }
+.report__status { color: #2e7d32; }
