@@ -5,15 +5,11 @@ Also called: Bacteremia, Blood Poisoning, Septic Shock, Septicemia, Toxic Shock 
 
 What is sepsis?
 
- 
-
 Sepsis is your body's overactive and extreme response to an infection. Sepsis is a life-threatening medical emergency. Without quick treatment, it can lead to tissue damage, organ failure, and even death.
 
 What causes sepsis?
 
 Sepsis happens when an infection you already have triggers a chain reaction throughout your body. Bacterial infections are the most common cause, but other types of infections can also cause it.
-
- 
 
 The infections are often in the lungs, stomach, kidneys, or bladder. It's possible for sepsis to begin with a small cut that gets infected or with an infection that develops after surgery. Sometimes, sepsis can occur in people who didn't even know that they had an infection.
 
@@ -57,7 +53,7 @@ How is sepsis diagnosed?
 
 To find out if you have sepsis, your health care provider:
 
-- Will take your medical history, which includes asking about your symptoms 
+- Will take your medical history, which includes asking about your symptoms
 
 - Will do a physical exam, which includes checking vital signs (your temperature, blood pressure, heart rate, and breathing)
 

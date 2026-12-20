@@ -4,15 +4,13 @@ URL: https://medlineplus.gov/mosquitobites.html
 
 Mosquitoes are insects that live all over the world. There are thousands of different species of mosquitoes; about 200 of those live in the United States.
 
-  
-
 Female mosquitoes bite animals and humans and drink a very small amount of their blood. They need protein and iron from blood to produce eggs. After drinking blood, they find some standing water and lay their eggs in it. The eggs hatch into larvae, then pupae, and then they become adult mosquitos. The males live for about a week to ten days, and the females can live up to several weeks. Some female mosquitoes can hibernate in the winter, and they can live for months.
 
 What health problems can mosquito bites cause?
 
 Most mosquito bites are harmless, but there are times when they can be dangerous. The ways that mosquito bites can affect humans include:
 
-- Causing itchy bumps, as an immune system response to the mosquito's saliva. This is the most common reaction. The bumps usually go away after a day or two. 
+- Causing itchy bumps, as an immune system response to the mosquito's saliva. This is the most common reaction. The bumps usually go away after a day or two.
 
 - Causing allergic reactions, including blisters, large hives, and in rare cases, anaphylaxis. Anaphylaxis is a severe allergic reaction that affects the whole body. It is a medical emergency.
 
@@ -36,7 +34,7 @@ Can mosquito bites be prevented?
 
 - Use an insect repellent when you go outdoors. Choose an Environmental Protection Agency (EPA)-registered insect repellent. They are evaluated to make sure they are safe and effective. Make sure that the repellant has one of these ingredients: DEET, picaridin, IR3535, oil of lemon eucalyptus, or para-menthane-diol. It is important to follow the instructions on the label.
 
-- Cover up. Wear long sleeves, long pants, and socks when outdoors. Mosquitoes may bite through thin fabric, so spray thin clothes with an EPA-registered repellent like permethrin. Don't apply permethrin directly to skin. 
+- Cover up. Wear long sleeves, long pants, and socks when outdoors. Mosquitoes may bite through thin fabric, so spray thin clothes with an EPA-registered repellent like permethrin. Don't apply permethrin directly to skin.
 
 - Mosquito-proof your home. Install or repair screens on windows and doors to keep mosquitoes out. Use air conditioning if you have it.
 

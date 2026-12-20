@@ -21,13 +21,10 @@ Imaging tests include:
 
 - Ultrasound
 
-- Nuclear medicine tests, including: 
-  
+- Nuclear medicine tests, including:
 
-  
 - Thyroid scan. It uses small amounts of radioactive material to create a picture of the thyroid, showing its size, shape, and position. It can help find the cause of hyperthyroidism and check for thyroid nodules (lumps in the thyroid).
-  
+
 - Radioactive iodine uptake test, or thyroid uptake test. It checks how well your thyroid is working and can help find the cause of hyperthyroidism.
- 
 
 NIH: National Institute of Diabetes and Digestive and Kidney Diseases

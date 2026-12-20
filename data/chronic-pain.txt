@@ -9,8 +9,6 @@ Pain is a signal from your nervous system that something may be wrong. It is an 
 
 Pain might be acute or chronic. The type of pain is based on how long and how often you have pain. Acute pain starts suddenly and goes away when the cause is treated or healed. This pain lets you know that you may be injured or have a problem you need to take care of. Chronic pain lasts longer than three months or the time in which you should have healed.
 
- 
-
 If you have chronic pain, it can occur most days or every day and may last for weeks, months, or even years. It can affect all aspects of daily life, including your mood and relationships. Treatment may not get rid of chronic pain, but it can help with your symptoms.
 
 What causes chronic pain?
@@ -20,8 +18,6 @@ Sometimes, acute pain can become chronic pain. The original cause may have been 
 What are the symptoms of chronic pain?
 
 Since people feel pain in different ways, two people could have the same issue, but each may have different symptoms. Chronic pain can occur anywhere in your body and may cause other symptoms such as fatigue, mood changes, or difficulty sleeping. If you have depression or stress, it may make chronic pain worse.
-
- 
 
 Who is more likely to get chronic pain?
 
@@ -49,7 +45,7 @@ Chronic pain lasts three months or longer or when pain continues after your body
 
 - Do a physical exam
 
-- Order blood tests or other medical tests 
+- Order blood tests or other medical tests
 
 What are the treatments for chronic pain?
 

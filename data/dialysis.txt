@@ -3,8 +3,8 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/dialysis.html
 Also called: Hemodialysis, Peritoneal Dialysis, Renal Dialysis, Renal dialysis
 
-When your kidneys are healthy, they clean your blood. They also make hormones that keep 
-your bones strong and your blood healthy. When your kidneys fail, you need treatment to 
+When your kidneys are healthy, they clean your blood. They also make hormones that keep
+your bones strong and your blood healthy. When your kidneys fail, you need treatment to
 replace the work your kidneys used to do. Unless you have a kidney transplant, you will need a treatment called dialysis.
 
 There are two main types of dialysis. Both types filter your blood to rid your body of harmful wastes, extra salt, and water.:

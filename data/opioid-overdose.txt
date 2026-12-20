@@ -6,11 +6,7 @@ What are opioids?
 
 Opioids, sometimes called narcotics, are a type of drug. They include strong prescription pain relievers such as oxycodone, hydrocodone, fentanyl, and tramadol. The illegal drug heroin is also an opioid.
 
- 
-
 A health care provider may give you a prescription opioid to reduce pain after you have had a major injury or surgery. You may get them if you have severe pain from health conditions like cancer. Some providers prescribe them for chronic pain.
-
- 
 
 Prescription opioids used for pain relief are generally safe when taken for a short time and as prescribed by your provider. However, people who take opioids are at risk for opioid use disorder (OUD) and overdose. These risks increase when these medicines are misused. Misuse can include taking more than your prescribed dose or taking it more often, using it to get high, or taking someone else's opioids.
 
@@ -32,7 +28,6 @@ An opioid overdose can happen for a variety of reasons, including if you:
 
 There is also a risk of overdose if you are getting medications for opioid use disorder (MOUD). MOUD is a treatment for OUD. Many of the medicines used for MOUD are also controlled substances that can be misused.
 
- 
 Who is at risk of an opioid overdose?
 
 Anyone who takes an opioid can be at risk of an overdose, but you are at higher risk if you:

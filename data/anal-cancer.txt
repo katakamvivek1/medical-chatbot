@@ -2,7 +2,7 @@ Anal Cancer
 Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/analcancer.html
 
-What is anal cancer? 
+What is anal cancer?
 
 Your anus is the opening at the end of your large intestine. It is where stool (poop) leaves your body. The anus is formed partly from your outer layers of skin and partly from your intestine. Anal cancer is a type of cancer that forms in the tissues of your anus.
 
@@ -46,16 +46,13 @@ To find out if you have anal cancer, your provider:
 
 - May do a digital rectal examination (DRE). A DRE is an exam of the anus and rectum. For the exam, your provider will insert a lubricated, gloved finger into the lower part of your rectum to feel for lumps or anything else that seems unusual.
 
-- May order tests that examine the anus and rectum, such as: 
-  
+- May order tests that examine the anus and rectum, such as:
 
-  
 - An anoscopy, an exam of the anus and lower rectum using a short, lighted tube called an anoscope. There is also a type of anoscopy called a high-resolution anoscopy. It uses a special magnifying device called a colposcope along with the anoscope to view these areas.
-  
+
 - A proctoscopy, a procedure to look inside the rectum and anus using a thin, tube-like instrument with a light and a lens.
-  
+
 - An endo-anal or endorectal ultrasound, a procedure in which an ultrasound probe is inserted into the rectum.
-  
 
 - May do a biopsy during an anoscopy or proctoscopy.
 

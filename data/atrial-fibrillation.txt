@@ -21,32 +21,29 @@ Anyone can develop AFib, but there are certain things that raise your risk for i
 
 - Aging. The risk of atrial fibrillation increases as you get older, especially when you are over age 65.
 
-- Family history and genetics. AFib can run in families. So can heart disease, which raises your risk of AFib. 
+- Family history and genetics. AFib can run in families. So can heart disease, which raises your risk of AFib.
 
 - Some lifestyle choices. Your risk is higher if you drink a lot of alcohol, use certain illegal drugs such as cocaine and methamphetamines, or smoke.
 
 - Having certain health conditions, such as:
-  
 
-  
 - High blood pressure
-  
+
 - Diabetes
-  
+
 - Heart failure
-  
+
 - Heart valve diseases
-  
+
 - Obesity
-  
+
 - Hyperthyroidism
-  
+
 - Chronic kidney disease
-  
+
 - COPD and other lung diseases
-  
+
 - Sleep apnea
-  
 
 - Race. AFib is more common in people with European ancestry.
 
@@ -111,62 +108,50 @@ The treatments for AFib may include:
 - Medicines to control your heart's rhythm and rate.
 
 - Following heart-healthy lifestyle changes, such as:
-  
 
-  
 - Following a heart-healthy eating plan that limits saturated fats, salt, and cholesterol. An example is the DASH eating plan.
-  
+
 - Limiting or avoiding alcohol, because it can increase your heart rate.
-  
+
 - Aiming for a healthy weight.
-  
+
 - Getting regular physical activity.
-  
+
 - Managing stress.
-  
+
 - Quitting smoking.
-  
 
 - Procedures such as:
-  
 
-  
 - Electrical cardioversion, which restores your heart rhythm using low-energy shocks to your heart.
-  
+
 - Catheter ablation, which scars the tissue that is causing the arrhythmia. The scar tissue blocks the abnormal heart signals.
-  
 
 - Surgeries such as:
-  
 
-  
 - Surgery to put in a pacemaker to help control the arrhythmia.
-  
+
 - A Maze procedure, which creates scar tissue in a maze-like pattern in certain parts of the heart.
-  
+
 - Left atrial appendage closure, a surgery on a small sac in the muscle wall of your left atrium (the upper left chamber of your heart). It helps prevent blood clots and can reduce your risk of stroke. This surgery is for people who are not able to take blood thinners.
-  
 
 Can atrial fibrillation (AFib) be prevented?
 
 There are steps you can take to help lower your risk of atrial fibrillation, such as:
 
 - Making heart-healthy lifestyle changes:
-  
 
-  
 - Following a heart-healthy eating plan
-  
+
 - Limiting or avoiding alcohol
-  
+
 - Aiming for a healthy weight
-  
+
 - Getting regular physical activity
-  
+
 - Managing stress
-  
+
 - Not smoking
-  
 
 - Avoiding illegal drugs, such as cocaine and methamphetamines
 

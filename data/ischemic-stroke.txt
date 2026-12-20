@@ -9,8 +9,6 @@ A stroke happens when there is a loss of blood flow to part of the brain. Your b
 
 There are two main types of strokes, ischemic and hemorrhagic. Ischemic stroke is the more common type. An ischemic stroke happens when a blood clot blocks a blood vessel in the brain. Quick treatment can save a life and improve the chances of recovery.
 
-  
-
 What causes an ischemic stroke?
 
 Ischemic strokes are usually caused by one or more of the following:
@@ -41,8 +39,6 @@ Symptoms of stroke often happen suddenly. They include:
 
 If you think someone is having a stroke, the F.A.S.T. test can help you remember what to look for. Think "FAST" and look for:
 
- 
-
 - Face drooping on one side when smiling.
 
 - Arm weakness that occurs when the arms are raised, and one arm drifts downward.
@@ -59,7 +55,7 @@ How is an ischemic stroke treated?
 
 It is important to treat strokes as quickly as possible. The most common treatments include:
 
-- Medicines such as blood thinners or thrombolytics (which break up and dissolve existing clots) may be used to prevent or treat ischemic stroke. 
+- Medicines such as blood thinners or thrombolytics (which break up and dissolve existing clots) may be used to prevent or treat ischemic stroke.
 
 - Surgery or stenting may be used to open narrowed arteries or remove plaque build-up from the carotid arteries, which supply blood to the brain.
 

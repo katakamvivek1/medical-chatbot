@@ -13,15 +13,15 @@ What causes birth defects?
 
 For some birth defects, researchers know the cause. But for many birth defects, the exact cause is unknown. Researchers think that most birth defects are caused by a complex mix of factors, which can include:
 
-- Genetics. One or more genes might have a change or mutation that prevents them from working properly. For example, this happens in Fragile X syndrome. With some defects, a gene or part of the gene might be missing. 
+- Genetics. One or more genes might have a change or mutation that prevents them from working properly. For example, this happens in Fragile X syndrome. With some defects, a gene or part of the gene might be missing.
 
-- Chromosomal problems. In some cases, a chromosome or part of a chromosome might be missing. This is what happens in Turner syndrome. In other cases, such as with Down syndrome, the child has an extra chromosome.  
+- Chromosomal problems. In some cases, a chromosome or part of a chromosome might be missing. This is what happens in Turner syndrome. In other cases, such as with Down syndrome, the child has an extra chromosome.
 
-- Exposures to medicines, chemicals, or other toxic substances. For example, alcohol misuse can cause fetal alcohol spectrum disorders.  
+- Exposures to medicines, chemicals, or other toxic substances. For example, alcohol misuse can cause fetal alcohol spectrum disorders.
 
-- Infections during pregnancy. For example, infection with Zika virus during pregnancy can cause a serious defect in the brain. 
+- Infections during pregnancy. For example, infection with Zika virus during pregnancy can cause a serious defect in the brain.
 
-- Lack of certain nutrients. Not getting enough folic acid before and during pregnancy is a key factor in causing neural tube defects. 
+- Lack of certain nutrients. Not getting enough folic acid before and during pregnancy is a key factor in causing neural tube defects.
 
 Who is at risk of having a baby with birth defects?
 
@@ -41,17 +41,11 @@ How are birth defects diagnosed?
 
 Health care providers can diagnose some birth defects during pregnancy, using prenatal testing.  That's why it important to get regular prenatal care.
 
- 
-
 Other birth defects may not be found until after the baby is born. Providers may find them through newborn screening. Some defects, such as club foot, are obvious right away. Other times, the health care provider may not discover a defect until later in life, when the child has symptoms.
-
- 
 
 What are the treatments for birth defects?
 
 Children with birth defects often need special care and treatments. Because the symptoms and problems caused by birth defects vary, the treatments also vary. Possible treatments may include surgery, medicines, assistive devices, physical therapy, and speech therapy.
-
- 
 
 Often, children with birth defects need a variety of services and may need to see several specialists. The primary health care provider can coordinate the special care that the child needs.
 
@@ -65,7 +59,7 @@ Not all birth defects can be prevented. But there are things you can do before a
 
 - Don't drink alcohol, smoke, or use "street" drugs
 
-- Talk to your health care provider about any medicines you are taking or thinking about taking. This includes prescription and over-the-counter medicines, as well as dietary or herbal supplements. 
+- Talk to your health care provider about any medicines you are taking or thinking about taking. This includes prescription and over-the-counter medicines, as well as dietary or herbal supplements.
 
 - Learn how to prevent infections during pregnancy
 

@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/personalhealthrecords.html
 Also called: Confidentiality, Electronic Health Records, Electronic health records, HIPAA, Patient Portals, Patient Records, Patient health record, Privacy
 
-You've probably seen your chart at your doctor's office. In fact, you may have charts at several doctors' offices.  If you've been in the hospital, you have a chart there, too. These charts are your medical records. They may be on paper or electronic. To keep track of all this information, it's a good idea to keep your own personal health record.  
+You've probably seen your chart at your doctor's office. In fact, you may have charts at several doctors' offices.  If you've been in the hospital, you have a chart there, too. These charts are your medical records. They may be on paper or electronic. To keep track of all this information, it's a good idea to keep your own personal health record.
 
 What kind of information would you put in a personal health record? You could start with:
 

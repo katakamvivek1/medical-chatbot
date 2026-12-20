@@ -7,7 +7,7 @@ A brain tumor is a growth of abnormal cells in the tissues of the brain. Brain t
 
 Brain tumors can cause many symptoms. Some of the most common are:
 
-- Headaches, often in the morning 
+- Headaches, often in the morning
 
 - Nausea and vomiting
 
@@ -15,7 +15,7 @@ Brain tumors can cause many symptoms. Some of the most common are:
 
 - Problems with balance or walking
 
-- Problems with thinking or memory 
+- Problems with thinking or memory
 
 - Feeling weak or sleepy
 

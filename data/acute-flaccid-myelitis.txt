@@ -23,7 +23,7 @@ What are the symptoms of acute flaccid myelitis (AFM)?
 
 Most people with AFM will suddenly have:
 
-- Arm or leg weakness 
+- Arm or leg weakness
 
 - A loss of muscle tone and reflexes
 
@@ -47,7 +47,7 @@ If you or your child develops any of these symptoms, get medical care right away
 
 How is acute flaccid myelitis (AFM) diagnosed?
 
-AFM causes many of the same symptoms as other neurologic diseases, such as transverse myelitis and Guillain-Barre syndrome. This can make it difficult to diagnose. To find out if you have AFM, your doctor may use: 
+AFM causes many of the same symptoms as other neurologic diseases, such as transverse myelitis and Guillain-Barre syndrome. This can make it difficult to diagnose. To find out if you have AFM, your doctor may use:
 
 - A neurologic exam, including looking at where there is weakness, poor muscle tone, and decreased reflexes
 
@@ -55,13 +55,11 @@ AFM causes many of the same symptoms as other neurologic diseases, such as trans
 
 - Lab tests on the cerebrospinal fluid (the fluid around the brain and spinal cord)
 
-- Nerve conduction and electromyography (EMG) studies. These tests check nerve speed and the response of muscles to the messages from the nerves. 
+- Nerve conduction and electromyography (EMG) studies. These tests check nerve speed and the response of muscles to the messages from the nerves.
 
 It is important that the tests are done as soon as possible after the symptoms start.
 
 What are the treatments for acute flaccid myelitis (AFM)?
-
- 
 
 There is no specific treatment for AFM. A doctor who specializes in treating brain and spinal cord illnesses (neurologist) may recommend treatments for specific symptoms. For example, physical and/or occupational therapy may help with arm or leg weakness. Researchers do not know the long-term outcomes of people who get AFM.
 

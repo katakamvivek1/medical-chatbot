@@ -49,7 +49,7 @@ Lupus can have many symptoms, and they differ from person to person. Some of the
 
 - Hair loss
 
-- Pale or purple fingers or toes, from cold and stress (Raynaud phenomenon) 
+- Pale or purple fingers or toes, from cold and stress (Raynaud phenomenon)
 
 - Sensitivity to the sun
 
@@ -83,7 +83,7 @@ Some people with lupus may be more likely to develop other conditions, such as c
 
 How is lupus diagnosed?
 
-There is no specific test for lupus, and it's often mistaken for other diseases that cause similar symptoms. So it may take a while to get a diagnosis. To find out if you have lupus, your health care provider: 
+There is no specific test for lupus, and it's often mistaken for other diseases that cause similar symptoms. So it may take a while to get a diagnosis. To find out if you have lupus, your health care provider:
 
 - Will ask about your symptoms, medical history, and family health history
 
@@ -94,13 +94,10 @@ There is no specific test for lupus, and it's often mistaken for other diseases 
 - May order other tests, such as urine tests
 
 - May do biopsies:
-  
 
-  
 - Skin biopsy (looking at skin samples under a microscope)
-  
+
 - Kidney biopsy (looking at tissue from your kidney under a microscope)
-  
 
 What are the treatments for lupus?
 

@@ -3,17 +3,17 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/giantcellarteritis.html
 Also called: Cranial arteritis, Temporal Arteritis, Temporal arteritis
 
-What is giant cell arteritis (GCA)? 
+What is giant cell arteritis (GCA)?
 
-Giant cell arteritis (GCA) is a type of vasculitis, a group of diseases that cause inflammation (swelling) of your blood vessels. Your blood vessels are thin tubes that carry blood through your body. GCA most often affects the arteries in your scalp and head, especially near your temples. GCA used to be called temporal arteritis. 
+Giant cell arteritis (GCA) is a type of vasculitis, a group of diseases that cause inflammation (swelling) of your blood vessels. Your blood vessels are thin tubes that carry blood through your body. GCA most often affects the arteries in your scalp and head, especially near your temples. GCA used to be called temporal arteritis.
 
- GCA can also affect your aorta and its main branches. Your aorta is the main artery carrying blood from the heart to the rest of your body. Swelling in your aorta can narrow the affected arteries and reduce blood flow. 
+GCA can also affect your aorta and its main branches. Your aorta is the main artery carrying blood from the heart to the rest of your body. Swelling in your aorta can narrow the affected arteries and reduce blood flow.
 
 What causes giant cell arteritis (GCA)?
 
 The cause of GCA is unknown. Your immune system, genes, and age may play a role.
 
-Who is more likely to develop giant cell arteritis (GCA)? 
+Who is more likely to develop giant cell arteritis (GCA)?
 
 GCA often occurs with another disorder called polymyalgia rheumatica. Polymyalgia rheumatica causes pain and stiffness in the shoulders, upper arms, hips, and sometimes the neck. Certain factors may make you more likely to develop these conditions:
 
@@ -53,7 +53,7 @@ There is no single test for GCA. To find out if you have GCA, your health care p
 
 - Will do a physical exam
 
-- May check the arteries near your temples for swelling, tenderness, or a weak pulse 
+- May check the arteries near your temples for swelling, tenderness, or a weak pulse
 
 - May order some tests, such as:
 
@@ -61,7 +61,7 @@ There is no single test for GCA. To find out if you have GCA, your health care p
 
 - A temporal artery biopsy in which a small piece of an artery near your temple is removed. It is checked under a microscope for signs of inflammation.
 
-- Imaging tests, such as an ultrasound, MRI, CT, or PET scan. These tests check for inflammation in your blood vessels. 
+- Imaging tests, such as an ultrasound, MRI, CT, or PET scan. These tests check for inflammation in your blood vessels.
 
 If your provider thinks you have GCA, they may start treatment before all the test results are ready. Starting treatment quickly can help prevent vision loss.
 
@@ -69,7 +69,7 @@ What are the treatments for giant cell arteritis (GCA)?
 
 GCA is usually treated with a high dose of corticosteroid medicine, which reduces inflammation. Treatment may continue for a year or longer. After your symptoms improve, your provider will slowly lower the dose.
 
-Corticosteroids can cause side effects, especially when taken for a long time. Possible side effects include: 
+Corticosteroids can cause side effects, especially when taken for a long time. Possible side effects include:
 
 - Weakened bones
 
@@ -93,11 +93,11 @@ Corticosteroids can cause side effects, especially when taken for a long time. P
 
 Your provider will monitor you for side effects. They may also suggest ways to protect your bones.
 
-Symptoms may return when the corticosteroid dose is lowered or the medicine is stopped. If this happens, your provider may change your treatment to another type of medicine that can reduce inflammation. 
+Symptoms may return when the corticosteroid dose is lowered or the medicine is stopped. If this happens, your provider may change your treatment to another type of medicine that can reduce inflammation.
 
 What other problems can giant cell arteritis (GCA) cause?
 
-GCA can weaken the wall of the aorta and cause a bulge called an aneurysm. It can also cause a stroke or other blood vessel problems. Your provider may use blood tests to check for inflammation and imaging tests to look for changes in your blood vessels.  
+GCA can weaken the wall of the aorta and cause a bulge called an aneurysm. It can also cause a stroke or other blood vessel problems. Your provider may use blood tests to check for inflammation and imaging tests to look for changes in your blood vessels.
 
 You may need to see specialists to help manage your care, such as:
 
@@ -111,17 +111,17 @@ You may also need to see other specialists, depending on which blood vessels are
 
 Can giant cell arteritis (GCA) be prevented?
 
-There is no known way to prevent GCA. 
+There is no known way to prevent GCA.
 
-You can help manage some of your symptoms by: 
+You can help manage some of your symptoms by:
 
 - Taking your medicine as prescribed
 
-- Eating a healthy, balanced diet 
+- Eating a healthy, balanced diet
 
-- Staying physically active 
+- Staying physically active
 
-- Keeping your follow-up appointments 
+- Keeping your follow-up appointments
 
 - Telling your provider about returning or new symptoms
 

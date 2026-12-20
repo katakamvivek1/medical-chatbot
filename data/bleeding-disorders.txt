@@ -3,9 +3,9 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/bleedingdisorders.html
 Also called: Blood Coagulation Disorders, Clotting disorders
 
-Normally, if you get hurt, your body forms a blood clot to stop the bleeding. For blood to clot, your body needs cells called platelets and proteins known as clotting factors. If 
-you have a bleeding disorder, you either do not have enough platelets or clotting factors 
-or they don't work the way they should. 
+Normally, if you get hurt, your body forms a blood clot to stop the bleeding. For blood to clot, your body needs cells called platelets and proteins known as clotting factors. If
+you have a bleeding disorder, you either do not have enough platelets or clotting factors
+or they don't work the way they should.
 
 Bleeding disorders can be the result of other diseases, such as severe liver disease or a lack of vitamin K. They can also be inherited. Hemophilia is an inherited bleeding disorder. Bleeding disorders can also be a side effect of medicines such as blood thinners.
 

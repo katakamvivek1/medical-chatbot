@@ -20,8 +20,6 @@ Myasthenia gravis, sometimes called MG, is a chronic (long-lasting) disease that
 
 - Moving your arms and legs
 
- 
-
 You can also have weakness in other muscles. This weakness gets worse with activity, and better with rest.
 
 Myasthenia gravis is a type of autoimmune disease. In autoimmune diseases, your immune system attacks the healthy cells of your organs and tissues by mistake.
@@ -58,7 +56,7 @@ The symptoms of myasthenia gravis will depend on which muscles are affected. The
 
 - Drooping of one or both eyelids
 
-- Blurred or double vision 
+- Blurred or double vision
 
 - Changes in facial expressions
 
@@ -83,15 +81,12 @@ There are many other conditions that can cause muscle weakness, so myasthenia gr
 - Will do a physical exam, including a neurological exam
 
 - Will likely order tests for myasthenia gravis, including:
-  
 
-   
 - Blood tests
-  
+
 - Imaging tests
-  
-- Electromyography (EMG) and nerve conduction studies 
-  
+
+- Electromyography (EMG) and nerve conduction studies
 
 What are the treatments for myasthenia gravis?
 

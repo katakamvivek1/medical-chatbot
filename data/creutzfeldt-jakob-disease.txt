@@ -7,7 +7,7 @@ Creutzfeldt-Jakob disease (CJD) is a rare, degenerative brain disorder. Symptoms
 
 The three main categories of CJD are  :
 
-- Sporadic CJD, which occurs for no known reason 
+- Sporadic CJD, which occurs for no known reason
 
 - Hereditary CJD, which runs in families
 

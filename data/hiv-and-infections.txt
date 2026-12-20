@@ -23,7 +23,7 @@ There are many types of OIs:
 
 - Bacterial infections, including tuberculosis, Salmonella infection, and Mycobacterium avium complex (MAC)
 
-- Viral infections, such as cytomegalovirus (CMV) and herpes simplex virus 1 (HSV-1)  
+- Viral infections, such as cytomegalovirus (CMV) and herpes simplex virus 1 (HSV-1)
 
 - Fungal infections, like yeast infections, Pneumocystis carinii pneumonia (PCP), and histoplasmosis
 
@@ -42,13 +42,10 @@ Can opportunistic infections (OIs) be prevented?
 The best way to prevent OIs infections is by taking your HIV medicines. Other steps you can take to help prevent OIs include:
 
 - Avoiding exposure to contaminated food and water:
- 
 
- 
 - Don't undercooked eggs, unpasteurized dairy products or fruit juices, or raw seed sprouts
- 
+
 - Don't drink water directly from a lake or river
- 
 
 - Talking to your provider about medicines and vaccines that prevent certain OIs
 

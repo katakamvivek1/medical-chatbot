@@ -11,8 +11,6 @@ When you breathe, your lungs take in oxygen. The oxygen passes into your blood, 
 
 Another part of breathing is removing the carbon dioxide from the blood and breathing it out. Having too much carbon dioxide in your blood can harm your organs.
 
- 
-
 What causes respiratory failure?
 
 Conditions that affect your breathing can cause respiratory failure. These conditions may affect the muscles, nerves, bones, or tissues that support breathing. Or they may affect the lungs directly. These conditions include:
@@ -44,24 +42,18 @@ Your health care provider will diagnose respiratory failure based on:
 - Your medical history
 
 - A physical exam, which often includes
- 
 
- 
 - Listening to your lungs to check for abnormal sounds
- 
+
 - Listening to your heart to check for arrhythmia
- 
+
 - Looking for a bluish color on your skin, lips, and fingernails
- 
 
 - Diagnostic tests, such as
- 
 
- 
 - Pulse oximetry, a small sensor that uses a light to measure how much oxygen is in your blood. The sensor goes on the end of your finger or on your ear.
- 
+
 - Arterial blood gas test, a test that measures the oxygen and carbon dioxide levels in your blood. The blood sample is taken from an artery, usually in your wrist.
- 
 
 Once you are diagnosed with respiratory failure, your provider will look for what is causing it. Tests for this often include a chest x-ray. If your provider thinks you may have arrhythmia because of the respiratory failure, you may have an EKG (electrocardiogram). This is simple, painless test that detects and records your heart's electrical activity.
 
@@ -87,7 +79,7 @@ One of the main goals of treatment is to get oxygen to your lungs and other orga
 
 - Other breathing treatments, such as noninvasive positive pressure ventilation (NPPV), which uses mild air pressure to keep your airways open while you sleep. Another treatment is a special bed that rocks back and forth, to help you breathe in and out.
 
-- Fluids, often through an intravenous (IV), to improve blood flow throughout your body. They also provide nutrition.  
+- Fluids, often through an intravenous (IV), to improve blood flow throughout your body. They also provide nutrition.
 
 - Medicines for discomfort
 

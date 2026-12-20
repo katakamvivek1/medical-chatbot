@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/salmonellainfections.html
 Also called: Typhoid Fever
 
-Salmonella is the name of a group of bacteria. In the United States, it is a common cause of foodborne illness.  
+Salmonella is the name of a group of bacteria. In the United States, it is a common cause of foodborne illness.
 Salmonella occurs in raw poultry, eggs, beef, and sometimes on unwashed fruit and vegetables. You also can get infected after handling pets, especially reptiles like snakes, turtles, and lizards.
 
 Symptoms include:

@@ -25,18 +25,15 @@ What are the types of dementia?
 
 The most common types of dementia are known as neurodegenerative disorders. These are diseases in which the cells of the brain stop working or die. They include:
 
-- Alzheimer's disease, which is the most common form of dementia among older people. People with Alzheimer's have plaques and tangles in their brain. These are abnormal buildups of different proteins. Beta-amyloid protein clumps up and forms plaques in between your brain cells. Tau protein builds up and forms tangles inside the nerve cells of your brain. There is also a loss of connection between nerve cells in the brain. 
+- Alzheimer's disease, which is the most common form of dementia among older people. People with Alzheimer's have plaques and tangles in their brain. These are abnormal buildups of different proteins. Beta-amyloid protein clumps up and forms plaques in between your brain cells. Tau protein builds up and forms tangles inside the nerve cells of your brain. There is also a loss of connection between nerve cells in the brain.
 
 - Lewy body dementia, which causes movement symptoms along with dementia. Lewy bodies are abnormal deposits of a protein in the brain.
 
 - Frontotemporal disorders, which cause changes to certain parts of the brain:
-	
 
-		
 - Changes in the frontal lobe lead to behavioral symptoms
-		
+
 - Changes in the temporal lobe lead to language and emotional disorders
-	
 
 - Vascular dementia, which involves changes to the brain's blood supply. It is often caused by a stroke or atherosclerosis (hardening of the arteries) in the brain.
 
@@ -81,8 +78,6 @@ The symptoms of dementia can vary, depending on which parts of the brain are aff
 - Forget old memories
 
 - Need help doing tasks that they used to do by themselves
-
- 
 
 Some people with dementia cannot control their emotions and their personalities may change. They may become apathetic, meaning that they are no longer interested in normal daily activities or events. They may lose their inhibitions and stop caring about other peoples' feelings.
 

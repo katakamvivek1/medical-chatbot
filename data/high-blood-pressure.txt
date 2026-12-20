@@ -13,48 +13,12 @@ How is high blood pressure diagnosed?
 
 High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis.
 
- 
-
- 
- 
- Blood Pressure Category
- Systolic Blood Pressure
- 
- Diastolic Blood Pressure
- 
- 
- 
- 
- Normal
- Less than 120
- and
- Less than 80
- 
- 
- Elevated
- 120 - 129
- and
- Less than 80
- 
- 
- High Blood Pressure Stage 1
- 130 - 139
- or
- 80 - 89
- 
- 
- High Blood Pressure Stage 2
- 140 or higher
- or
- 90 or higher
-   
-
- Hypertensive Crisis (dangerously high blood pressure - seek medical care right away)
- Higher than 180
- and
- Higher than 120
- 
- 
+Blood Pressure Category | Systolic Blood Pressure |  | Diastolic Blood Pressure
+Normal | Less than 120 | and | Less than 80
+Elevated | 120 - 129 | and | Less than 80
+High Blood Pressure Stage 1 | 130 - 139 | or | 80 - 89
+High Blood Pressure Stage 2 | 140 or higher | or | 90 or higher
+Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) | Higher than 180 | and | Higher than 120
 
 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex.
 
@@ -62,7 +26,7 @@ What are the different types of high blood pressure?
 
 There are two main types of high blood pressure:
 
-- Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. 
+- Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older.
 
 - Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it.
 

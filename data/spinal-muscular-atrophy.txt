@@ -5,11 +5,7 @@ Also called: SMA
 
 What is spinal muscular atrophy (SMA)?
 
- 
-
 Spinal muscular atrophy (SMA) is a group of genetic diseases that damages and kills motor neurons. Motor neurons are a type of nerve cell in the spinal cord and lower part of the brain. They control movement in your arms, legs, face, chest, throat, and tongue.
-
- 
 
 As the motor neurons die off, your muscles start to weaken and atrophy (waste away). The muscle damage gets worse over time and can affect speaking, walking, swallowing, and breathing.
 
@@ -63,6 +59,6 @@ There is no cure for SMA. Treatments can help manage symptoms and prevent compli
 
 - Good nutrition and a balanced diet to help maintain weight and strength. Some people might need a feeding tube in order to get the nutrition they need.
 
-- Breathing support for people who have muscle weakness in the neck, throat, and chest. The support may include devices to help with breathing during the day and to prevent sleep apnea at night. Some people might need to be on a ventilator. 
+- Breathing support for people who have muscle weakness in the neck, throat, and chest. The support may include devices to help with breathing during the day and to prevent sleep apnea at night. Some people might need to be on a ventilator.
 
 NIH: National Institute of Neurological Disorders and Stroke

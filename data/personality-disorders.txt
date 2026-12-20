@@ -25,7 +25,7 @@ Cluster A personality disorders involve unusual and odd thoughts and behaviors. 
 
 Cluster B personality disorders involve dramatic and emotional thoughts and behaviors that can keep changing. It includes:
 
-- Antisocial personality disorder, in which a person has a long-term pattern of manipulating, exploiting, or violating the rights of others. 
+- Antisocial personality disorder, in which a person has a long-term pattern of manipulating, exploiting, or violating the rights of others.
 
 - Borderline personality disorder, in which a person has lots of trouble managing their emotions. This makes them impulsive and uncertain about how they see themselves. It can cause a lot of trouble in their relationships.
 
@@ -55,7 +55,6 @@ How are personality disorders diagnosed?
 
 A mental health care provider can diagnose personality disorders. A mental health provider is a health care professional who specializes in diagnosing and treating mental health problems. To make a diagnosis, the provider will consider the person's symptoms, experiences, and family medical history. A thorough medical exam may also be done to help rule out other possible causes of the symptoms.
 
- 
 How are personality disorders treated?
 
 Talk therapy, also known as psychotherapy, is the main treatment for personality disorders. Medicines may help relieve certain symptoms, such as anxiety or mood swings.

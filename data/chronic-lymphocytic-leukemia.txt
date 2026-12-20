@@ -17,8 +17,6 @@ When you have leukemia, your bone marrow makes large numbers of abnormal cells. 
 
 What is chronic lymphocytic leukemia (CLL)?
 
- 
-
 Chronic lymphocytic leukemia (CLL) is a type of chronic leukemia. "Chronic" means that the leukemia usually gets worse slowly. In CLL, the bone marrow makes abnormal lymphocytes (a type of white blood cell). When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.
 CLL is one of the most common types of leukemia in adults. It often occurs during or after middle age. It is rare in children.
 
@@ -58,7 +56,6 @@ In the beginning, CLL does not cause any symptoms. Later, you can have symptoms 
 
 - Drenching night sweats
 
-    
 How is chronic lymphocytic leukemia (CLL) diagnosed?
 
 Your health care provider may use many tools to diagnose CLL:
@@ -69,7 +66,7 @@ Your health care provider may use many tools to diagnose CLL:
 
 - Blood tests, such as a complete blood count (CBC) with differential and blood chemistry tests. Blood chemistry tests measure different substances in the blood, including electrolytes, fats, proteins, glucose (sugar), and enzymes. Specific blood chemistry tests include a basic metabolic panel (BMP), a comprehensive metabolic panel (CMP), kidney function tests, liver function tests, and an electrolyte panel.
 
-- Flow cytometry tests, which check for leukemia cells and identify which type of leukemia it is. The tests can be done on blood, bone marrow, or other tissue. 
+- Flow cytometry tests, which check for leukemia cells and identify which type of leukemia it is. The tests can be done on blood, bone marrow, or other tissue.
 
 - Genetic tests to look for gene and chromosome changes
 
@@ -78,8 +75,6 @@ If you are diagnosed with CLL, you may have additional tests to see whether the 
 What are the treatments for chronic lymphocytic leukemia (CLL)?
 
 Treatments for CLL include:
-
-    
 
 - Watchful waiting, which means that you don't get treatment right away. Your health care provider regularly checks to see if your signs or symptoms appear or change.
 

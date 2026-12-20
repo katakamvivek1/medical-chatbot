@@ -5,8 +5,6 @@ Also called: Clostridioides difficile infections, Clostridium difficile Infectio
 
 What is C. diff?
 
- 
-
 C. diff is a bacterium that can cause diarrhea and more serious intestinal conditions such as colitis. You may see it called other names, such as Clostridioides difficile (the new name), Clostridium difficile (an older name), and C. difficile. It causes close to half a million illnesses each year.
 
 What causes C. diff infections?
@@ -49,15 +47,13 @@ How are C. diff infections diagnosed?
 
 If you have been taking antibiotics recently and have symptoms of a C. diff infection, you should see your health care provider. Your provider will ask about your symptoms and do a lab test of your stool. In some cases, you might also need an imaging test such as an x-ray or CT scan to check for complications.
 
-	
-
 What are the treatments for C. diff infections?
 
 Certain antibiotics can treat C. diff infections. If you were already taking a different antibiotic when you got C. diff, your provider may ask you to stop taking that one.
 
 If you have a severe case, you may need to stay in the hospital. If you have very severe pain or serious complications, you may need surgery to remove the diseased part of your colon.
 
-About 1 in 6 people who have had a C. diff infection will get it again within the following 2 to 8 weeks. This is called recurrent C. diff. It could be that your original infection came back or that you have a new infection. Contact your provider if your symptoms come back. 
+About 1 in 6 people who have had a C. diff infection will get it again within the following 2 to 8 weeks. This is called recurrent C. diff. It could be that your original infection came back or that you have a new infection. Contact your provider if your symptoms come back.
 
 For people who keep getting C. diff infections, treatments such as fecal microbiota transplants (FMT) have shown promising results. FMT uses stool (or bacteria from stool) from a healthy donor to try to restore the balance of healthy bacteria in your intestines.
 
@@ -65,7 +61,7 @@ Can C. diff infections be prevented?
 
 There are steps you can take to try to prevent getting or spreading C. diff:
 
-- Wash your hands with soap and water after you use the bathroom and before you eat. 
+- Wash your hands with soap and water after you use the bathroom and before you eat.
 
 - If you have diarrhea, clean the bathroom that you used before anyone else uses it. Use bleach mixed with water or another disinfectant to clean the toilet seat, handle, and lid.
 

@@ -17,7 +17,7 @@ Vascular diseases are conditions which affect your vascular system. They are com
 
 - Aneurysm - a bulge or "ballooning" in the wall of an artery
 
-- Atherosclerosis - a disease in which plaque builds up inside your arteries. Plaque is made up of fat, cholesterol, calcium, and other substances found in the blood. 
+- Atherosclerosis - a disease in which plaque builds up inside your arteries. Plaque is made up of fat, cholesterol, calcium, and other substances found in the blood.
 
 - Blood clots, including deep vein thrombosis and pulmonary embolism
 
@@ -72,8 +72,6 @@ The risk factors for vascular diseases can vary, depending on the specific disea
 What are the symptoms of vascular diseases?
 
 The symptoms for each disease are different.
-
- 
 
 How are vascular diseases diagnosed?
 

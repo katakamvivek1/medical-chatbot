@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/amblyopia.html
 Also called: Lazy Eye, Lazy eye
 
-What is amblyopia? 
+What is amblyopia?
 
 Amblyopia, or "lazy eye," is reduced vision in one eye or, less often, both eyes. It develops in childhood when the brain and the eye don't work together the way they should. The brain has trouble recognizing the sight from one eye. Over time, the brain relies more on the stronger eye, and vision in the other eye may get worse.
 
@@ -13,9 +13,9 @@ Sometimes the cause of amblyopia is unknown. It often develops when another eye 
 
 - Strabismus, in which the eyes don't line up or look in the same direction.
 
-- Refractive errors, such as nearsightedness, farsightedness, and astigmatism. They are more likely to cause amblyopia when the glasses prescription is much stronger in one eye than the other or strong in both eyes. 
+- Refractive errors, such as nearsightedness, farsightedness, and astigmatism. They are more likely to cause amblyopia when the glasses prescription is much stronger in one eye than the other or strong in both eyes.
 
-- A cataract, which clouds the lens of the eye. 
+- A cataract, which clouds the lens of the eye.
 
 - Other conditions that block vision, such as a drooping eyelid or a scar on the clear front of the eye.
 
@@ -41,11 +41,11 @@ Amblyopia often has no obvious symptoms. Some children may show signs such as:
 
 How is amblyopia diagnosed?
 
-Amblyopia can be hard to notice. It may be found during a routine vision screening. To find out if your child has amblyopia, an eye care specialist will do an eye exam. They will check each eye to see if one sees better than the other. For a baby or young child, they may cover one of your child's eyes and watch how they look at or follow an object.  
+Amblyopia can be hard to notice. It may be found during a routine vision screening. To find out if your child has amblyopia, an eye care specialist will do an eye exam. They will check each eye to see if one sees better than the other. For a baby or young child, they may cover one of your child's eyes and watch how they look at or follow an object.
 
 What are the treatments for amblyopia?
 
-Treatment for amblyopia focuses on correcting any vision problem and helping the brain use the weaker eye. Early treatment usually gives the best results, but treatment may also help older children. Without treatment, a child may have lifelong vision problems. 
+Treatment for amblyopia focuses on correcting any vision problem and helping the brain use the weaker eye. Early treatment usually gives the best results, but treatment may also help older children. Without treatment, a child may have lifelong vision problems.
 
 Treatment depends on the cause. It may include:
 
@@ -57,7 +57,7 @@ Treatment depends on the cause. It may include:
 
 - Prescription eye drops in the stronger eye. The medicine temporarily blurs vision in that eye.
 
-- Binocular digital therapy, a prescription treatment that uses specially designed videos or games to help the eyes work together. Depending on the device, your child may use a headset or a screen with special glasses. 
+- Binocular digital therapy, a prescription treatment that uses specially designed videos or games to help the eyes work together. Depending on the device, your child may use a headset or a screen with special glasses.
 
 Your child's vision may start to improve within a few weeks. But it will probably take months to get the best results. Your child may need to keep using the patch longer, sometimes for a few years.
 

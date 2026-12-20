@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/stemcells.html
 Also called: Cord Blood, Stem Cell Transplantation
 
-Stem cells are cells with the potential to develop into many different types of cells in the body. They serve as a repair system for the body. There are two main types of stem cells: embryonic stem cells and adult stem cells.  
+Stem cells are cells with the potential to develop into many different types of cells in the body. They serve as a repair system for the body. There are two main types of stem cells: embryonic stem cells and adult stem cells.
 
 Stem cells are different from other cells in the body in three ways:
 

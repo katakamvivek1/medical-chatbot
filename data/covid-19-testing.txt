@@ -6,13 +6,10 @@ Also called: COVID-19 antibody test, COVID-19 viral test, SARS-CoV-2 Testing, SA
 COVID-19 (coronavirus disease 2019) is a disease caused by a virus called SARS-CoV-2. There are two types of tests for this virus:
 
 - A viral test tells you if you have a current infection. Viral tests can either be rapid tests or laboratory tests:
- 
 
- 
-- Rapid tests can be done in minutes. They are often antigen tests, which look for specific proteins from the virus. Some rapid tests are self-tests which you can do at home. 
- 
+- Rapid tests can be done in minutes. They are often antigen tests, which look for specific proteins from the virus. Some rapid tests are self-tests which you can do at home.
+
 - Laboratory tests can take days to complete and include PCR tests.
- 
 
 - An antibody (serology) test might tell you if you had a past infection.
 

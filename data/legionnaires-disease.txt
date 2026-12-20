@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/legionnairesdisease.html
 Also called: Legionellosis
 
-What is Legionnaires' Disease? 
+What is Legionnaires' Disease?
 
 Legionnaires' disease is a serious type of pneumonia caused by Legionella bacteria. The disease got its name when a group of people at an American Legion convention became ill with this type of pneumonia.
 
@@ -35,11 +35,9 @@ Most healthy people who come in contact with the bacteria do not become sick. Yo
 
 - Have recently stayed in a hospital or had surgery requiring anesthesia
 
-What are the symptoms of Legionnaires' disease? 
+What are the symptoms of Legionnaires' disease?
 
 The symptoms usually show up 2 to 14 days after you were exposed to Legionella bacteria. Most of the symptoms are similar to those of other types of pneumonia. But Legionnaires' disease may also cause gastrointestinal symptoms and mental changes.
-
- 
 
 The symptoms of Legionnaires' disease may include:
 

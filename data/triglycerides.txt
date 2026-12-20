@@ -36,30 +36,11 @@ How are high triglycerides diagnosed?
 
 There is a blood test that measures your triglycerides, along with your cholesterol. Triglyceride levels are measured in milligrams per deciliter (mg/dL). The guidelines for triglyceride levels are
 
-    
-       
-        Category
-        Triglyceride Level
-      
-    
-    
-      
-        Normal
-        Less than 150mg/dL
-      
-      
-        Borderline high
-        150 to 199 mg/dL
-      
-      
-        High
-        200 to 499 mg/dL
-      
-      
-        Very high
-        500 mg/dL and above
-      
-    
+Category | Triglyceride Level
+Normal | Less than 150mg/dL
+Borderline high | 150 to 199 mg/dL
+High | 200 to 499 mg/dL
+Very high | 500 mg/dL and above
 
 Levels above 150mg/dl may raise your risk for heart disease. A triglyceride level of 150 mg/dL or higher is also a risk factor for metabolic syndrome.
 

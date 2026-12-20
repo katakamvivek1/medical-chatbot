@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/downsyndrome.html
 Also called: Trisomy 21
 
-What is Down syndrome? 
+What is Down syndrome?
 
 Down syndrome is a condition in which a person has an extra chromosome or an extra piece of a chromosome. This extra copy changes how a baby's body and brain develop. It can cause both mental and physical challenges during their lifetime. Even though people with Down syndrome might act and look similar, each person has different abilities.
 
@@ -19,11 +19,7 @@ What are the symptoms of Down syndrome?
 
 The symptoms of Down syndrome are different in each person. And people with Down syndrome may have different problems at different times of their lives. They usually have mild to moderate intellectual disabilities. Their development is often delayed. For example, they may start talking later than other children.
 
- 
-
 Some of the common physical signs of Down syndrome include:
-
- 
 
 - A flat face
 
@@ -68,8 +64,6 @@ There are two basic types of tests that help find Down syndrome during pregnancy
 - Prenatal diagnostic tests can diagnose or rule out Down syndrome by checking the chromosomes in a sample of cells. These tests have a small risk of causing a miscarriage, so they're often done after a screening test shows that an unborn baby could have Down syndrome.
 
 After a baby is born, the provider may make an initial diagnosis of Down syndrome based on the physical signs of the syndrome. The provider can use a karyotype genetic test to confirm the diagnosis. The test can check for extra chromosomes in a sample of the baby's blood.
-
-  
 
 What are the treatments for Down syndrome?
 

@@ -5,13 +5,9 @@ Also called: Bronchogenic Carcinoma, Bronchogenic carcinoma, Non-Small Cell Lung
 
 What is lung cancer?
 
- 
-
 Lung cancer is cancer that forms in tissues of the lung, usually in the cells that line the air passages. It is the leading cause of cancer death in both men and women.
 
 There are two main types: small cell lung cancer and non-small cell lung cancer. These two types grow differently and are treated differently. Non-small cell lung cancer is the more common type.
-
- 
 
 Who is more likely to develop lung cancer?
 
@@ -26,15 +22,12 @@ Anyone can develop lung cancer, but certain factors raise your risk of getting i
 - Being exposed to asbestos, arsenic, chromium, beryllium, nickel, soot, or tar in the workplace.
 
 - Being exposed to radiation, for example from:
-	
 
-		
 - Radiation therapy to the breast or chest
-		
+
 - Radon in the home or workplace
-		
+
 - Certain imaging tests such as CT scans
-	
 
 - HIV infection. Your risk is higher if you have HIV. However, smoking rates are higher in people who have HIV, so it's not clear whether the increased risk is from the HIV infection or from smoking.
 
@@ -43,8 +36,6 @@ Anyone can develop lung cancer, but certain factors raise your risk of getting i
 What are the symptoms of lung cancer?
 
 Lung cancer may not cause any signs or symptoms until the cancer is advanced. Sometimes the cancer is found during a chest x-ray done for another condition.
-
- 
 
 The symptoms of lung cancer may include:
 

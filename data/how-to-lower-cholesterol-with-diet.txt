@@ -19,30 +19,11 @@ Heart-healthy lifestyle changes include a diet to lower your cholesterol. The DA
 
 Choose healthier fats.You should limit both total fat and saturated fat. No more than 25 to 35% of your daily calories should come from dietary fats, and less than 7% of your daily calories should come from saturated fat. Depending upon how many calories you eat per day, here are the maximum amounts of saturated fats that you should eat:
 
- 
- 
- 
- Calories per Day
- Saturated Fat
- 
- 
- 
-  
- 1,200
- 8 grams
- 
-
- 1,500
- 10 grams
- 
- 
- 2,00013 grams
- 
- 
- 2,500
- 17 grams
- 
- 
+Calories per Day | Saturated Fat
+1,200 | 8 grams
+1,500 | 10 grams
+2,000 | 13 grams
+2,500 | 17 grams
 
 Saturated fat is a bad fat because it raises your LDL (bad cholesterol) level more than anything else in your diet. It is found in some meats, dairy products, chocolate, baked goods, and deep-fried and processed foods.
 
@@ -62,8 +43,6 @@ Eat lots of fruits and vegetables. They are important sources of vitamins, fiber
 
 Increase plant stanols and sterols in your diet.These are substances that also help prevent your digestive tract from absorbing cholesterol. You should try to get 2 grams of them per day. They can be found in whole grains, nuts, legumes, and oils, such as olive oil and avocado oil. They are also added to some foods, such as certain types of orange juice, margarine, and bread.
 
- 
-
 Eat foods that are high in omega-3 fatty acids. These special fats can lower LDL and triglyceride levels. They can also help control blood pressure and may lower your risk of heart rhythm problems. If you have heart disease, they may lower your risk of heart attack.  Omega-3 fatty acids can be found in:
 
 - Fish such as salmon, tuna (canned or fresh), and mackerel. Most people should try to eat these fish two times a week. But if you are pregnant or breastfeeding, you should avoid fish that could be high in mercury, such as mackerel.
@@ -74,7 +53,7 @@ Eat foods that are high in omega-3 fatty acids. These special fats can lower LDL
 
 Limit salt. You should try to limit the amount of sodium (salt) that you eat to no more than 2,300 milligrams (about 1 teaspoon of salt) a day. That includes all the sodium you eat, whether it's added in cooking, used at the table, or already present in food products. Limiting salt won't lower your cholesterol, but it can lower your risk of heart diseases by helping to lower your blood pressure. You can reduce your sodium by instead choosing low-salt and "no added salt" foods and seasonings at the table or while cooking.
 
-Limit alcohol. Alcohol adds extra calories, which can lead to weight gain. Being overweight can raise your LDL level and lower your HDL level. Too much alcohol can also increase your risk of heart diseases because it can raise your blood pressure and triglyceride level. It's best not to drink, but if you do: 
+Limit alcohol. Alcohol adds extra calories, which can lead to weight gain. Being overweight can raise your LDL level and lower your HDL level. Too much alcohol can also increase your risk of heart diseases because it can raise your blood pressure and triglyceride level. It's best not to drink, but if you do:
 
 - Have no more than 2 drinks per day if you are a man
 

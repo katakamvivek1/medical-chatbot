@@ -38,30 +38,11 @@ There is a blood test to measure cholesterol levels. The test gives information 
 
 For anyone aged 19 or younger, the healthy levels of cholesterol are
 
-    
-        
-            Type of Cholesterol
-            Healthy Level
-        
-    
-    
-        
-            Total Cholesterol
-            Less than 170 mg/dL       
-        
-        
-            Non-HDL
-            Less than 120 mg/dL       
-        
-        
-            LDL
-            Less than 110 mg/dL       
-        
-        
-            HDL
-            More than 45 mg/dL       
-        
-    
+Type of Cholesterol | Healthy Level
+Total Cholesterol | Less than 170 mg/dL
+Non-HDL | Less than 120 mg/dL
+LDL | Less than 110 mg/dL
+HDL | More than 45 mg/dL
 
 When and how often your child or teen should get this test depends on their age, risk factors, and family history. The general recommendations are:
 
@@ -71,14 +52,13 @@ When and how often your child or teen should get this test depends on their age,
 
 - Some children may have this test starting at age 2 if there is a family history of high cholesterol, heart attack, or stroke
 
- 
 What are the treatments for high cholesterol in children and teens?
 
 Lifestyle changes are the main treatment for high cholesterol in children and teens. These changes include:
 
 - Being more active. This includes getting regular physical activity and spending less time sitting (in front of a television, at a computer, on a phone or tablet, etc.).
 
-- Healthy eating. A diet to lower cholesterol includes limiting foods that are high in saturated fat, sugar, and cholesterol. It is also important to eat plenty of fresh fruits, vegetables, and whole grains. 
+- Healthy eating. A diet to lower cholesterol includes limiting foods that are high in saturated fat, sugar, and cholesterol. It is also important to eat plenty of fresh fruits, vegetables, and whole grains.
 
 - Losing weight, if your child or teen is overweight or has obesity.
 

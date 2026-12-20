@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/oralcancer.html
 Also called: Mouth Cancer, Tongue Cancer
 
-What is oral cancer? 
+What is oral cancer?
 
 Oral cancer is cancer of the mouth. It is a type of head and neck cancer. Most oral cancers are squamous cell cancers. They begin in the flat cells that cover the surfaces of your mouth, tongue, and lips. The cancer cells may spread into deeper tissue as the cancer grows.
 
@@ -61,7 +61,7 @@ To find out if you have oral cancer, your provider may use:
 
 - A biopsy or other procedure to collect cells from the lip or oral cavity. The cells are viewed under a microscope to find out if they are abnormal.
 
-- Imaging tests. 
+- Imaging tests.
 
 What are the treatments for oral cancer?
 

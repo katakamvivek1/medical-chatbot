@@ -5,8 +5,6 @@ Also called: Autoimmune Thyroiditis, Hashimoto's Disease, Underactive Thyroid, U
 
 What is hypothyroidism?
 
- 
-
 Hypothyroidism, or underactive thyroid, happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs.
 
 Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods. Without enough thyroid hormones, many of your body's functions slow down. But there are treatments that can help.
@@ -14,8 +12,6 @@ Your thyroid is a small, butterfly-shaped gland in the front of your neck. It ma
 What causes hypothyroidism?
 
 Hypothyroidism has several causes. They include:
-
- 
 
 - Hashimoto's disease, an autoimmune disorder where your immune system attacks your thyroid. This is the most common cause.
 
@@ -31,13 +27,9 @@ Hypothyroidism has several causes. They include:
 
 - In rare cases, a pituitary disease or too much or too little iodine in your diet
 
- 
-
 Who is at risk for hypothyroidism?
 
 You are at higher risk for hypothyroidism if you:
-
- 
 
 - Are a woman
 
@@ -65,13 +57,9 @@ You are at higher risk for hypothyroidism if you:
 
 - Have lupus, a chronic autoimmune disease
 
- 
-
 What are the symptoms of hypothyroidism?
 
 The symptoms of hypothyroidism can vary from person to person and may include:
-
- 
 
 - Fatigue
 
@@ -101,8 +89,6 @@ The symptoms of hypothyroidism can vary from person to person and may include:
 
 - Goiter, an enlarged thyroid that may cause your neck to look swollen. Sometimes it can cause trouble with breathing or swallowing.
 
- 
-
 Because hypothyroidism develops slowly, many people don't notice symptoms of the disease for months or even years.
 
 What other problems can hypothyroidism cause?
@@ -115,26 +101,16 @@ How is hypothyroidism diagnosed?
 
 Your health care provider may use many tools to make a diagnosis:
 
- 
-
 - A medical history, which includes asking about your symptoms
 
 - A physical exam
 
 - Thyroid tests, such as
-		
 
- 
-			
 - TSH, T3, T4, and thyroid antibody  blood tests.
-			
+
 - Imaging tests, such as a thyroid scan, ultrasound, or radioactive iodine uptake test. A radioactive iodine uptake test measures how much radioactive iodine your thyroid takes up from your blood after you swallow a small amount of it.
-		
 
-		 
-
- 
- 
 What are the treatments for hypothyroidism?
 
 The treatment for hypothyroidism is medicine to replace the hormone that your own thyroid can no longer make. About 6 to 8 weeks after you start taking the medicine, you will get a blood test to check your thyroid hormone level. Your health care provider will adjust your dose if needed. Each time your dose is adjusted, you'll have another blood test. Once you find the right dose, you will probably get a blood test in 6 months. After that, you will need the test once a year.

@@ -5,15 +5,13 @@ Also called: Herpes Zoster, Herpes zoster, Postherpetic Neuralgia
 
 What is shingles?
 
-Shingles (herpes zoster) is an infection that causes a painful rash. It is caused by the varicella-zoster virus (VZV). This is the same virus that causes chickenpox. After you have chickenpox, the virus stays in your body. It may not cause problems for many years. But as you get older, the virus may become active again and cause shingles. 
+Shingles (herpes zoster) is an infection that causes a painful rash. It is caused by the varicella-zoster virus (VZV). This is the same virus that causes chickenpox. After you have chickenpox, the virus stays in your body. It may not cause problems for many years. But as you get older, the virus may become active again and cause shingles.
 
 Is shingles contagious?
 
-Shingles is not contagious. You cannot get shingles from someone else. But you can catch chickenpox from someone with shingles if you have direct contact with fluid from their shingles rash. 
+Shingles is not contagious. You cannot get shingles from someone else. But you can catch chickenpox from someone with shingles if you have direct contact with fluid from their shingles rash.
 
 The risk of spreading the virus is low if the shingles rash is kept covered. People with shingles cannot spread the virus before their rash blisters appear or after the rash crusts.
-
- 
 
 Who is at risk for shingles?
 
@@ -35,7 +33,7 @@ What are the symptoms of shingles?
 
 Early signs of shingles include burning or shooting pain and tingling or itching. It is usually on one side of the body or face. The pain can be mild to severe.
 
-Up to several days later, you will get a rash. It consists of blisters that typically scab over in 7 to 10 days. The rash is usually a single stripe around either the left or the right side of the body. In other cases, the rash is only on one side of the face. In rare cases (usually among people with weakened immune systems), the rash may be more widespread. It might look similar to a chickenpox rash. 
+Up to several days later, you will get a rash. It consists of blisters that typically scab over in 7 to 10 days. The rash is usually a single stripe around either the left or the right side of the body. In other cases, the rash is only on one side of the face. In rare cases (usually among people with weakened immune systems), the rash may be more widespread. It might look similar to a chickenpox rash.
 
 Some people may also have other symptoms:
 
@@ -76,15 +74,12 @@ There is a vaccine, called Shingrix, to help prevent shingles and its complicati
 If you have shingles, you can help prevent spreading the virus to others by:
 
 - Staying away from:
-  
 
-  
 - People with weakened immune systems
-  
+
 - People who have not had chickenpox or the chickenpox vaccine, especially if they are pregnant
-  
+
 - Premature or low birth weight babies
-  
 
 - Keeping the rash covered
 

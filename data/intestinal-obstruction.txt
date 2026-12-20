@@ -3,21 +3,21 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/intestinalobstruction.html
 Also called: Bowel Obstruction, Bowel obstruction, Fecal Impaction, Intestinal Volvulus, Intussusception, Paralytic Ileus
 
-An intestinal obstruction occurs when food or stool cannot move through the intestines. The obstruction can be complete or partial. There are many causes. The most common are adhesions, hernias, cancers, and certain medicines. 
+An intestinal obstruction occurs when food or stool cannot move through the intestines. The obstruction can be complete or partial. There are many causes. The most common are adhesions, hernias, cancers, and certain medicines.
 
 Symptoms include:
 
-- Severe abdominal pain or cramping 
+- Severe abdominal pain or cramping
 
-- Vomiting 
+- Vomiting
 
-- Bloating 
+- Bloating
 
-- Loud bowel sounds 
+- Loud bowel sounds
 
-- Swelling of the abdomen 
+- Swelling of the abdomen
 
-- Inability to pass gas 
+- Inability to pass gas
 
 - Constipation
 

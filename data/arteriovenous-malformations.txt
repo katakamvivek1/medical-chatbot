@@ -49,7 +49,7 @@ To find out if you have an AVM, your health care provider:
 
 - Will ask about your symptoms and medical history.
 
-- Will do a physical exam. This may include listening for a bruit. A bruit is whooshing sound caused by the rapid blood flow through the arteries and veins of an AVM. 
+- Will do a physical exam. This may include listening for a bruit. A bruit is whooshing sound caused by the rapid blood flow through the arteries and veins of an AVM.
 
 - May order imaging tests, such as a CT scan, MRI, ultrasound, or cerebral angiography. For a cerebral angiography, you are injected with a special dye that helps the blood vessels in your brain show up on x-rays.
 
@@ -61,7 +61,7 @@ Treatments for AVMs will depend on factors such as:
 
 - Its size
 
-- Your symptoms 
+- Your symptoms
 
 - Your overall health
 
@@ -73,6 +73,6 @@ The treatment options may include:
 
 - Medicines to help with the symptoms from AVMs.
 
-- Surgery, which may be done if you have a higher-than-usual risk of bleeding. There are a few different types of surgery for AVMs. In some cases, you may have more than one type. Surgery can be risky, especially when it's done on the brain or spinal cord. So you and your provider will need to discuss the risks and benefits of doing the surgery before you make a decision. 
+- Surgery, which may be done if you have a higher-than-usual risk of bleeding. There are a few different types of surgery for AVMs. In some cases, you may have more than one type. Surgery can be risky, especially when it's done on the brain or spinal cord. So you and your provider will need to discuss the risks and benefits of doing the surgery before you make a decision.
 
 NIH: National Institute of Neurological Disorders and Stroke

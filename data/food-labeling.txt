@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/foodlabeling.html
 Also called: Nutrition Labeling, Nutrition labeling
 
-All packaged foods and beverages in the United States have food labels. These "Nutrition Facts" labels can help you make smarter food choices and eat a healthy diet. 
+All packaged foods and beverages in the United States have food labels. These "Nutrition Facts" labels can help you make smarter food choices and eat a healthy diet.
 
 Before you read the food label, you should know a few things:
 

@@ -4,7 +4,7 @@ URL: https://medlineplus.gov/chlamydiainfections.html
 
 What is chlamydia?
 
-Chlamydia is a common sexually transmitted infection (STI). It is caused by bacteria called Chlamydia trachomatis. Anyone can get chlamydia. It often doesn't cause symptoms, so people may not know that they have it. Antibiotics can cure it. But if it's not treated, chlamydia can cause serious health problems. 
+Chlamydia is a common sexually transmitted infection (STI). It is caused by bacteria called Chlamydia trachomatis. Anyone can get chlamydia. It often doesn't cause symptoms, so people may not know that they have it. Antibiotics can cure it. But if it's not treated, chlamydia can cause serious health problems.
 
 How is chlamydia spread?
 
@@ -19,8 +19,6 @@ Chlamydia is more common in young people, especially young women. You are more l
 What are the symptoms of chlamydia?
 
 Chlamydia doesn't usually cause any symptoms. So you may not realize that you have it. But even if you don't have symptoms, you can still pass the infection to others.
-
- 
 
 If you do have symptoms, they may not appear until several weeks after you have sex with someone who has chlamydia.
 
@@ -46,7 +44,6 @@ How is chlamydia diagnosed?
 
 There are lab tests to diagnose chlamydia. Your health care provider may ask you to provide a urine sample. Or your provider may use (or ask you to use) a cotton swab to get a sample from your vagina to test for chlamydia.
 
-  
 Who should be tested for chlamydia?
 
 You should go to your provider for a test if you have symptoms of chlamydia or if you have a partner who has an STI. If you are pregnant, you should get a test when you go to your first prenatal visit.

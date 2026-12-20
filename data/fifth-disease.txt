@@ -7,8 +7,6 @@ What is fifth disease?
 
 Fifth disease, also called erythema infectiosum, is a viral infection caused by parvovirus B19. This virus only infects people; it's not the same type of parvovirus that dogs and cats can get.
 
- 
-
 Fifth disease mostly affects children. It often causes a bright red rash on their cheeks (sometimes called a "slapped cheek" rash).
 
 In the United States, parvovirus B19 infections are more common in late winter, spring, and early summer. There are usually minor outbreaks of fifth disease about every 3 to 4 years.
@@ -18,13 +16,10 @@ What causes fifth disease?
 Parvovirus B19, which causes fifth disease, can spread from person to person:
 
 - Through respiratory droplets, such as saliva (spit), sputum, or nasal mucus. The droplets can spread when:
-	
 
-		
 - Someone who has the virus coughs and sneezes
-		
+
 - You touch an item that has the virus on it
-	
 
 - Through blood or blood products
 
@@ -66,15 +61,11 @@ How is fifth disease diagnosed?
 
 There is no routine lab test to diagnose fifth disease. Providers can often diagnose fifth disease just by seeing the "slapped cheek" rash and rashes on the body.
 
- 
-
 There is testing to show whether or not you have protection (immunity) against the B19 parvovirus or if you have had a recent infection. This test is usually not needed, but your provider may order the test if you are pregnant or at higher risk for complications of the disease.
 
 What are the treatments for fifth disease?
 
 There is no specific treatment for fifth disease. It is usually mild and goes away on its own.
-
- 
 
 To feel better, get plenty of rest. Taking acetaminophen can help with the fever and pain. Do not give aspirin to children, because it may cause Reye syndrome. This is a rare, serious illness that can affect the brain and liver.
 
@@ -86,7 +77,7 @@ There is no vaccine to prevent fifth disease. But you can help protect yourself 
 
 - Covering your mouth and nose when you cough or sneeze
 
-- Avoiding touching your eyes, nose, and mouth with unwashed hands 
+- Avoiding touching your eyes, nose, and mouth with unwashed hands
 
 - Avoiding close contact with people who are sick
 

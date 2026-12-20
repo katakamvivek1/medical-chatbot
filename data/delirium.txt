@@ -4,8 +4,6 @@ URL: https://medlineplus.gov/delirium.html
 
 What is delirium?
 
- 
-
 Delirium is a mental state in which you are confused, disoriented, and not able to think or remember clearly. It usually starts suddenly. It is often temporary and treatable.
 
 There are three types of delirium:
@@ -98,13 +96,11 @@ Your health care provider may use many tools to make a diagnosis:
 
 - Physical and neurological exams
 
-- Mental status testing, which checks for problems with your thinking and alertness 
+- Mental status testing, which checks for problems with your thinking and alertness
 
 - Lab and  diagnostic imaging tests
 
 Delirium and dementia have similar symptoms, so it can be hard to tell them apart. You can also have both at the same time. The differences between them are that:
-
- 
 
 - Delirium starts suddenly and can cause hallucinations. It is mainly a problem with attention and staying alert. The symptoms may get better or worse and can last for hours or weeks.
 

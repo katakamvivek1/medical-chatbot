@@ -29,58 +29,27 @@ Cholesterol numbers are measured in milligrams per deciliter (mg/dL). Talk with 
 
 Anyone age 19 or younger:
 
-Type of Cholesterol
-Healthy Level
-
-Total Cholesterol
-Less than 170 mg/dL
-
-Non-HDL
-Less than 120 mg/dL
-
-LDL
-Less than 110 mg/dL
-
-HDL
-More than 45mg/dL
+Type of Cholesterol | Healthy Level
+Total Cholesterol | Less than 170 mg/dL
+Non-HDL | Less than 120 mg/dL
+LDL | Less than 110 mg/dL
+HDL | More than 45mg/dL
 
 Men age 20 or older:
 
-Type of Cholesterol
-Healthy Level
-
-Total Cholesterol
-Less than 200 mg/dL
-
-Non-HDL
-Less than 130 mg/dL
-
-LDL
-Less than 100 mg/dL
-
-HDL
-Greater than or equal to 60 mg/dL is best.
-
-Levels less than 40 mg/dL are considered low.
+Type of Cholesterol | Healthy Level
+Total Cholesterol | Less than 200 mg/dL
+Non-HDL | Less than 130 mg/dL
+LDL | Less than 100 mg/dL
+HDL | Greater than or equal to 60 mg/dL is best. Levels less than 40 mg/dL are considered low.
 
 Women age 20 or older:
 
-Type of Cholesterol
-Healthy Level
-
-Total Cholesterol
-Less than 200 mg/dL
-
-Non-HDL
-Less than 130 mg/dL
-
-LDL
-Less than 100 mg/dL
-
-HDL
-Greater than or equal to 60 mg/dL is best.
-
-Levels less than 50 mg/dL are considered low.
+Type of Cholesterol | Healthy Level
+Total Cholesterol | Less than 200 mg/dL
+Non-HDL | Less than 130 mg/dL
+LDL | Less than 100 mg/dL
+HDL | Greater than or equal to 60 mg/dL is best. Levels less than 50 mg/dL are considered low.
 
 Triglycerides are not a type of cholesterol, but they are also measured in this test.  A normal triglyceride level is below 150 mg/dL. You might need treatment if you have triglyceride levels that are borderline high (150-199 mg/dL) or high (200 mg/dL or more).
 
@@ -92,20 +61,11 @@ Your provider may use a new risk estimator tool called PREVENT, which stands for
 
 LDL goal by risk level
 
-Risk level
-Healthy LDL Level
-
-Low or borderline risk
-100 mg/dL or below
-
-High risk of future heart attack or stroke
-70 mg/dL or below
-
-Already have heart disease
-70 mg/dL or below
-
-Already have heart disease and are at very high risk
-55 mg/dL or below
+Risk level | Healthy LDL Level
+Low or borderline risk | 100 mg/dL or below
+High risk of future heart attack or stroke | 70 mg/dL or below
+Already have heart disease | 70 mg/dL or below
+Already have heart disease and are at very high risk | 55 mg/dL or below
 
 How often should I get a cholesterol test?
 

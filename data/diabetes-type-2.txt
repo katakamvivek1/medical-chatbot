@@ -5,8 +5,6 @@ Also called: Non-Insulin Dependent Diabetes Mellitus, Sugar Diabetes, Type 2 Dia
 
 What is type 2 diabetes?
 
- 
-
 Type 2 diabetes is a disease in which your blood glucose, or blood sugar, levels are too high. Glucose is your main source of energy. It comes from the foods you eat. A hormone called insulin helps the glucose get into your cells to give them energy. If you have diabetes, your body doesn't make enough insulin or doesn't use insulin well. The glucose then stays in your blood and not enough goes into your cells.
 
 Over time, having too much glucose in your blood can cause health problems. But you can take steps to manage your diabetes and try to prevent these health problems.
@@ -26,8 +24,6 @@ Type 2 diabetes usually starts with insulin resistance. This is a condition in w
 Who is at risk for type 2 diabetes?
 
 You are at higher risk of developing type 2 diabetes if you:
-
- 
 
 - Are over age 45. Children, teenagers, and younger adults can get type 2 diabetes, but it is more common in middle-aged and older people.
 
@@ -75,7 +71,7 @@ Your provider will use blood tests to diagnose type 2 diabetes. The blood tests 
 
 - Fasting plasma glucose (FPG) test, which measures your current blood glucose level. You need to fast (not eat or drink anything except water) for at least 8 hours before the test.
 
-- Random plasma glucose (RPG) test, which measures your current blood glucose level. This test is used when you have diabetes symptoms and the provider does not want to wait for you to fast before having the test. 
+- Random plasma glucose (RPG) test, which measures your current blood glucose level. This test is used when you have diabetes symptoms and the provider does not want to wait for you to fast before having the test.
 
 What are the treatments for type 2 diabetes?
 

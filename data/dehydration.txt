@@ -5,11 +5,7 @@ Also called: Thirst
 
 What is dehydration?
 
- 
-
 Dehydration is a condition caused by the loss of too much fluid from the body.  It happens when you are losing more fluids than you are taking in, and your body does not have enough fluids to work properly.
-
- 
 
 What causes dehydration?
 
@@ -35,7 +31,7 @@ Certain people are more likely to develop dehydration:
 
 - Infants and young children, who are more likely to have diarrhea or vomiting
 
-- People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes, cystic fibrosis, or kidney problems	
+- People with chronic illnesses that cause them to urinate or sweat more often, such as diabetes, cystic fibrosis, or kidney problems
 
 - People who take medicines that cause them to urinate or sweat more
 
@@ -117,7 +113,7 @@ Can dehydration be prevented?
 
 The key to preventing dehydration is making sure that you get enough fluids:
 
-- Drink enough water every day. Each person's needs can be different, so ask your health care provider how much you should be drinking each day. 
+- Drink enough water every day. Each person's needs can be different, so ask your health care provider how much you should be drinking each day.
 
 - Avoid drinks that have sugar and caffeine.
 

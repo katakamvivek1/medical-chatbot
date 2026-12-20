@@ -17,8 +17,6 @@ When you have leukemia, your bone marrow makes large numbers of abnormal cells. 
 
 What is acute lymphocytic leukemia (ALL)?
 
- 
-
 Acute lymphocytic leukemia is a type of acute leukemia. It's also called ALL and acute lymphoblastic leukemia. "Acute" means that it usually gets worse quickly if it's not treated. ALL is the most common type of cancer in children. It can also affect adults.
 
 In ALL, the bone marrow makes too many lymphocytes, a type of white blood cell. These cells normally help your body fight infection. But in ALL, they are abnormal and cannot fight infection very well. They also crowd out the healthy cells, which can lead to infection, anemia, and easy bleeding. These abnormal cells can also spread to other parts of the body, including the brain and spinal cord.
@@ -76,18 +74,12 @@ Your health care provider may use many tools to diagnose ALL and figure out whic
 - A medical history
 
 - Blood tests, such as
-      
 
-         
 - Complete blood count (CBC) with differential
-         
-- Blood chemistry tests such as a basic metabolic panel (BMP), comprehensive metabolic panel (CMP), kidney function tests, liver function tests, and electrolyte panel
-         
-- Blood smear
-      
 
-  
-        
+- Blood chemistry tests such as a basic metabolic panel (BMP), comprehensive metabolic panel (CMP), kidney function tests, liver function tests, and electrolyte panel
+
+- Blood smear
 
 - Bone marrow tests. There are two main types - bone marrow aspiration and bone marrow biopsy. Both tests involve removing a sample of bone marrow and bone. The samples are sent to a lab for testing.
 
@@ -109,7 +101,7 @@ Treatments for ALL include:
 
 Treatment is usually done in two phases:
 
-- The goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This treatment puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared. 
+- The goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This treatment puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared.
 
 - The second phase is known as post-remission therapy. Its goal is to prevent a relapse (return) of the cancer. It involves killing any remaining leukemia cells that may not be active but could begin to regrow.
 

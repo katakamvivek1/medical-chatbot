@@ -5,8 +5,6 @@ Also called: Staph, Vancomycin-Resistant Staphylococcus aureus
 
 What are Staphylococcal (staph) infections?
 
- 
-
 Staphylococcus (staph) is a group of bacteria. There are more than 30 types. A type called Staphylococcus aureus causes most infections.
 
 Staph bacteria can cause many different types of infections, including:
@@ -27,15 +25,11 @@ Staph bacteria can cause many different types of infections, including:
 
 What causes staph infections?
 
- 
-
 Some people carry staph bacteria on their skin or in their noses, but they do not get an infection. But if they get a cut or wound, the bacteria can enter the body and cause an infection.
 
 Staph bacteria can spread from person to person. They can also spread on objects, such as towels, clothing, door handles, athletic equipment, and remotes. If you have staph and do not handle food properly when you are preparing it, you can also spread staph to others.
 
 Who is more likely to get a staph infection?
-
- 
 
 Anyone can develop a staph infection, but certain people are more likely to get one, including those who:
 
@@ -61,8 +55,6 @@ Anyone can develop a staph infection, but certain people are more likely to get 
 
 What are the symptoms of staph infections?
 
- 
-
 The symptoms of a staph infection depend on the type of infection:
 
 - Skin infections can look like pimples or boils. They may be red, swollen, and painful. Sometimes there is pus or other drainage. They can turn into impetigo, which turns into a crust on the skin, or cellulitis, a swollen, red area of skin that feels hot.
@@ -71,7 +63,7 @@ The symptoms of a staph infection depend on the type of infection:
 
 - Endocarditis causes some flu-like symptoms: fever, chills, and fatigue. It also causes symptoms such as rapid heartbeat, shortness of breath, and fluid buildup in your arms or legs.
 
-- Food poisoning typically causes nausea and vomiting, diarrhea, and fever. If you lose too many fluids, you may also become dehydrated. 
+- Food poisoning typically causes nausea and vomiting, diarrhea, and fever. If you lose too many fluids, you may also become dehydrated.
 
 - Pneumonia symptoms include a high fever, chills, and cough that doesn't get better. You may also have chest pain and shortness of breath.
 
@@ -79,21 +71,15 @@ The symptoms of a staph infection depend on the type of infection:
 
 How are staph infections diagnosed?
 
- 
-
 Your health care provider will do a physical exam and ask about your symptoms. Often, providers can tell if you have a staph skin infection by looking at it. To check for other types of staph infections, providers may do a culture, with a skin scraping, tissue sample, stool sample, or throat or nasal swabs. There may be other tests, such as imaging tests, depending on the type of infection.
 
 What are the treatments for staph infections?
-
- 
 
 Treatment for staph infections is antibiotics. Depending on the type of infection, the antibiotics might be a cream, ointment, medicines (to swallow), or intravenous (IV) medicine. If you have an infected wound, your provider might drain it. Sometimes you may need surgery for bone infections.
 
 Some staph infections, such as MRSA (methicillin-resistant Staphylococcus aureus), are resistant to many antibiotics. There are still certain antibiotics that can treat these infections.
 
 Can staph infections be prevented?
-
- 
 
 Certain steps can help to prevent staph infections:
 

@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/cryptosporidiosis.html
 Also called: Crypto
 
-What is cryptosporidiosis? 
+What is cryptosporidiosis?
 
 Cryptosporidiosis is a contagious disease that causes watery diarrhea. It is caused by parasites called Cryptosporidium, or Crypto . These parasites live in soil, food, and water. They are found in every region of the United States and throughout the world. Crypto can also be found on surfaces or dirty hands that have been contaminated with the stool (poop) of humans or animals that have the infection.
 

@@ -3,9 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/medicaid.html
 Also called: Insurance
 
-Medicaid is government health insurance that helps many low-income people in the United States to pay their medical bills. The Federal government sets up general guidelines for the program, but each state has its own rules. Your state might require you to pay a part of the cost for some medical services. 
-
- 
+Medicaid is government health insurance that helps many low-income people in the United States to pay their medical bills. The Federal government sets up general guidelines for the program, but each state has its own rules. Your state might require you to pay a part of the cost for some medical services.
 
 You have to meet certain requirements to get Medicaid help. These might involve:
 

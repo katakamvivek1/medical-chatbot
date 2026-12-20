@@ -2,7 +2,7 @@ Drug Safety
 Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/drugsafety.html
 
-Before any drug can be sold in the United States, it must be approved by the U.S. Food and Drug Administration (FDA). This is true whether it's a prescription or an over-the-counter drug. The FDA evaluates both the effectiveness and safety of a drug by looking at: 
+Before any drug can be sold in the United States, it must be approved by the U.S. Food and Drug Administration (FDA). This is true whether it's a prescription or an over-the-counter drug. The FDA evaluates both the effectiveness and safety of a drug by looking at:
 
 - How animal testing and human clinical trials affect the condition the drug is treating
 

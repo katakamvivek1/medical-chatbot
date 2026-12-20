@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/gastrointestinalbleeding.html
 Also called: Bleeding, Gastrointestinal, GI Bleeding, GI bleeding, Rectal Bleeding
 
-Your digestive or gastrointestinal (GI) tract includes the esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. Bleeding can come from any of these areas. The amount of bleeding can be so small that only a lab test can find it. 
+Your digestive or gastrointestinal (GI) tract includes the esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. Bleeding can come from any of these areas. The amount of bleeding can be so small that only a lab test can find it.
 
 Signs of bleeding in the digestive tract depend on where it is and how much bleeding there is.
 

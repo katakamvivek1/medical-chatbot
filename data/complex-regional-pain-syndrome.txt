@@ -3,35 +3,35 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/complexregionalpainsyndrome.html
 Also called: CRPS, Causalgia, Reflex Sympathetic Dystrophy, Reflex sympathetic dystrophy
 
-What is complex regional pain syndrome (CRPS)? 
+What is complex regional pain syndrome (CRPS)?
 
-Complex regional pain syndrome (CRPS) is a chronic (long-lasting) pain condition. It usually affects an arm, hand, leg, or foot after an injury, surgery, or other trauma. The pain is often much worse than you would expect from your injury and may continue after your injury has healed. 
+Complex regional pain syndrome (CRPS) is a chronic (long-lasting) pain condition. It usually affects an arm, hand, leg, or foot after an injury, surgery, or other trauma. The pain is often much worse than you would expect from your injury and may continue after your injury has healed.
 
 There are two types of CRPS:
 
 - Type 1 is the most common type. It occurs after an illness or injury that doesn't directly damage a nerve. It used to be called reflex sympathetic dystrophy (RSD).
 
-- Type 2 occurs after an injury to a specific nerve. It used to be called causalgia. 
+- Type 2 occurs after an injury to a specific nerve. It used to be called causalgia.
 
-What causes complex regional pain syndrome (CRPS)? 
+What causes complex regional pain syndrome (CRPS)?
 
 The cause of CRPS is unknown. Researchers think it involves changes in how your nerves, spinal cord, and brain process pain signals.
 
-A broken bone, especially a broken wrist, is a common trigger. Other possible triggers include: 
+A broken bone, especially a broken wrist, is a common trigger. Other possible triggers include:
 
 - Surgery
 
 - A sprain or strain, such as a sprained ankle or wrist
 
-- A burn, cut, or needle stick 
+- A burn, cut, or needle stick
 
 - Keeping a limb still for a long time, for example, because you're wearing a cast
 
-Who is more likely to develop complex regional pain syndrome (CRPS)? 
+Who is more likely to develop complex regional pain syndrome (CRPS)?
 
-CRPS can affect anyone, but it is more common in women. You can get it at any age, although it is uncommon in young children. Not everyone who has an injury develops CRPS. 
+CRPS can affect anyone, but it is more common in women. You can get it at any age, although it is uncommon in young children. Not everyone who has an injury develops CRPS.
 
-What are the symptoms of complex regional pain syndrome (CRPS)? 
+What are the symptoms of complex regional pain syndrome (CRPS)?
 
 You may have these symptoms of CRPS in the affected area:
 
@@ -43,21 +43,21 @@ You may have these symptoms of CRPS in the affected area:
 
 - Changes in sweating
 
-- Joint swelling and stiffness 
+- Joint swelling and stiffness
 
-- Muscle weakness, spasms, tremors, or involuntary muscle tightening 
+- Muscle weakness, spasms, tremors, or involuntary muscle tightening
 
 - Trouble moving the affected body part
 
 Moving or touching the affected limb may increase your pain. Over time, the pain may spread to most or all the affected limb. Less often, symptoms may appear in the same area on the other side of your body.
 
-How long CRPS lasts varies from person to person. Your pain may improve over time, and you may find it easier to do everyday activities. Some people continue to have pain or other symptoms for months or years. Children and younger people may be more likely to recover fully. 
+How long CRPS lasts varies from person to person. Your pain may improve over time, and you may find it easier to do everyday activities. Some people continue to have pain or other symptoms for months or years. Children and younger people may be more likely to recover fully.
 
-Talk with your health care provider if pain after an injury seems severe, lasts longer than expected, or makes the affected limb difficult to touch or move. 
+Talk with your health care provider if pain after an injury seems severe, lasts longer than expected, or makes the affected limb difficult to touch or move.
 
 How is complex regional pain syndrome (CRPS) diagnosed?
 
-To find out if you have CRPS, your provider will review your medical history, ask about your symptoms, and do a physical exam. You may also have tests to look for changes that can occur with CRPS or to rule out other conditions. These tests may include:  
+To find out if you have CRPS, your provider will review your medical history, ask about your symptoms, and do a physical exam. You may also have tests to look for changes that can occur with CRPS or to rule out other conditions. These tests may include:
 
 - X-rays
 
@@ -65,21 +65,21 @@ To find out if you have CRPS, your provider will review your medical history, as
 
 - A bone scan to look for changes in the affected bones
 
-- Sweat-production tests (QSART) to compare how much the affected and unaffected limbs sweat 
+- Sweat-production tests (QSART) to compare how much the affected and unaffected limbs sweat
 
-What are the treatments for complex regional pain syndrome (CRPS)? 
+What are the treatments for complex regional pain syndrome (CRPS)?
 
-Starting treatment early may improve CRPS symptoms. Treatment focuses on easing pain, improving movement, and helping you use the affected limb in daily life. Because no single treatment works for everyone, your provider may recommend a combination of treatments. Treatment options include both medicines and non-drug pain management techniques: 
+Starting treatment early may improve CRPS symptoms. Treatment focuses on easing pain, improving movement, and helping you use the affected limb in daily life. Because no single treatment works for everyone, your provider may recommend a combination of treatments. Treatment options include both medicines and non-drug pain management techniques:
 
-- Physical and occupational therapy. Gentle, guided movement may help you improve your strength, flexibility, and ability to use the affected limb.  
+- Physical and occupational therapy. Gentle, guided movement may help you improve your strength, flexibility, and ability to use the affected limb.
 
 - Medicines. Different medicines may be used to ease pain, swelling, or nerve pain. Some are taken by mouth, while others are applied to the skin.
 
-- Exercises that retrain the brain. These may include imagining movement or using a mirror to view the reflection of your unaffected limb, which makes it look like your affected limb is moving.  
+- Exercises that retrain the brain. These may include imagining movement or using a mirror to view the reflection of your unaffected limb, which makes it look like your affected limb is moving.
 
 - Talk therapy. Approaches such as cognitive behavioral therapy (CBT) may help you cope with chronic pain.
 
-- Spinal cord stimulation. A provider implants a device that sends mild electrical signals to your spinal cord to help reduce pain. 
+- Spinal cord stimulation. A provider implants a device that sends mild electrical signals to your spinal cord to help reduce pain.
 
 - Nerve blocks. A provider injects numbing medicine near certain nerves to help ease your pain.
 

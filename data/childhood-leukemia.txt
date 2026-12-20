@@ -19,7 +19,7 @@ What are the types of leukemia in children?
 
 There are different types of leukemia. Some types are acute (fast growing). They usually get worse quickly if they are not treated. Most childhood leukemias are acute:
 
-- Acute lymphocytic leukemia (ALL), which is the most common type of leukemia in children and the most common cancer in children. In ALL, the bone marrow makes too many lymphocytes, a type of white blood cell. 
+- Acute lymphocytic leukemia (ALL), which is the most common type of leukemia in children and the most common cancer in children. In ALL, the bone marrow makes too many lymphocytes, a type of white blood cell.
 
 - Acute myeloid leukemia (AML), which happens when bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets.
 
@@ -30,8 +30,6 @@ Other types of leukemia are chronic (slow growing). They usually get worse over 
 - Chronic myeloid leukemia (CML), in which the bone marrow makes abnormal granulocytes (a type of white blood cell). It is very rare in children.
 
 There are some other rare types of leukemia in children, including juvenile myelomonocytic leukemia (JMML).
-
- 
 
 What causes leukemia in children?
 
@@ -47,24 +45,19 @@ The factors that raise the risk of childhood leukemia include:
 
 - Exposure to radiation, including radiation therapy
 
-- Having certain genetic conditions, such as 
-	
+- Having certain genetic conditions, such as
 
-	
 - Ataxia telangiectasia
-	
+
 - Down syndrome
-	
+
 - Fanconi anemia
-	
+
 - Li-Fraumeni syndrome
-	
+
 - Neurofibromatosis type 1
-	
 
 There are other factors that may raise the risk of getting one or more of the specific types of childhood leukemia.
-
- 
 
 What are the symptoms of leukemia in children?
 

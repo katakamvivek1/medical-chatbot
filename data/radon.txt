@@ -34,7 +34,7 @@ Testing is fairly inexpensive and easy to do. You can buy a test kit at most har
 
 There are both long- and short-term test kits:
 
-- Short-term kits measure radon for 2-90 days for quick results 
+- Short-term kits measure radon for 2-90 days for quick results
 
 - Long-term kits measure radon in your home for over 90 days
 
@@ -46,8 +46,8 @@ If the testing shows that you have an unsafe level of radon in your home, you ca
 
 You can also take some other steps to reduce radon levels in your home:
 
-- Increase air flow in your house by opening windows and using fans and vents to circulate air. But this will only temporarily reduce the radon levels. 
+- Increase air flow in your house by opening windows and using fans and vents to circulate air. But this will only temporarily reduce the radon levels.
 
-- Seal cracks in floors and walls with plaster, caulk, or other materials designed for this purpose. 
+- Seal cracks in floors and walls with plaster, caulk, or other materials designed for this purpose.
 
 - After any fixes, monitor the radon levels to make sure that they are lower.

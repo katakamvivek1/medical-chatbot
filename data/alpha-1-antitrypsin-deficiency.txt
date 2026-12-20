@@ -13,8 +13,6 @@ What causes alpha-1 antitrypsin deficiency (AAT deficiency)?
 
 AAT deficiency is a genetic disorder. That means it's caused by changes in your genes, which may also be called gene variants or mutations.
 
- 
-
 Your genes carry information that controls what you look like and how your body works. AAT deficiency is caused by changes in the SERPINA1 gene, which carries instructions for making the AAT protein. These gene changes are inherited from your parents, so AAT deficiency tends to run in families:
 
 - If you have two mutated copies of the gene, it means you have a condition called AAT deficiency. People with this disorder have a higher risk of getting lung disease or liver damage before the age of 45.
@@ -59,7 +57,7 @@ How is alpha-1 antitrypsin deficiency (AAT deficiency) diagnosed?
 
 Your health care provider may test you for AAT deficiency if you have:
 
-- Symptoms of AAT deficiency 
+- Symptoms of AAT deficiency
 
 - A condition that could be related to AAT deficiency
 

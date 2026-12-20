@@ -3,11 +3,11 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/asthmainchildren.html
 Also called: Childhood Asthma, Childhood asthma, Pediatric asthma
 
-What is asthma? 
+What is asthma?
 
 Asthma is a chronic (long-term) lung disease. It affects your airways, the tubes that carry air in and out of your lungs. When you have asthma, your airways can become inflamed and narrowed. This can cause wheezing, coughing, and tightness in your chest. When these symptoms get worse than usual, it is called an asthma attack or flare-up.
 
-How does asthma affect children? 
+How does asthma affect children?
 
 Asthma often starts during childhood, usually before age 5. Many children have asthma - it is the most common chronic disease of childhood. It can cause children to miss school and end up in the hospital. But treatments can help manage asthma.
 
@@ -15,41 +15,33 @@ What causes asthma in children?
 
 The exact cause of asthma is unknown. Genetics and environment likely play a role in which children get asthma.
 
- 
-
 An asthma attack can happen when your child is exposed to an asthma trigger. An asthma trigger is something that can set off or worsen asthma symptoms. Different triggers can cause different types of asthma:
 
 - Allergic asthma is caused by allergens. Allergens are substances that cause an allergic reaction. They can include
-	
 
-	
-- Dust mites 
-	
+- Dust mites
+
 - Mold
-	
-- Pets 
-	
+
+- Pets
+
 - Pollen from grass, trees, and weeds
-	
+
 - Waste from pests such as cockroaches and mice
-	
 
 - Nonallergic asthma is caused by triggers that are not allergens, such as
-	
 
-	
 - Breathing in cold air
-	
+
 - Certain medicines
-	
+
 - Household chemicals
-	
+
 - Infections such as colds and the flu
-	
+
 - Outdoor air pollution
-	
+
 - Tobacco smoke
-	
 
 - Exercise-induced asthma happens during physical exercise, especially when the air is dry
 
@@ -61,7 +53,7 @@ Certain factors raise the risk of asthma in children:
 
 - Being exposed to secondhand smoke when their mother is pregnant with them or when they are small children
 
-- Genetics and family history. Children are more likely to have asthma if one of their parents has it, especially if it's the mother.  
+- Genetics and family history. Children are more likely to have asthma if one of their parents has it, especially if it's the mother.
 
 - Race or ethnicity. Black and African Americans and Puerto Ricans are at higher risk of asthma than people of other races or ethnicities.
 

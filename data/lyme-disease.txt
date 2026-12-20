@@ -5,8 +5,6 @@ Also called: Borreliosis, Erythema Migrans, Post-Treatment Lyme Disease Syndrome
 
 What is Lyme disease?
 
- 
-
 Lyme disease is a bacterial infection you get from the bite of an infected tick. At first, Lyme disease usually causes symptoms such as a rash, fever, headache, and fatigue.  But if it is not treated early, the infection can spread to your joints, heart, and nervous system. Prompt treatment can help you recover quickly.
 
 What causes Lyme disease?
@@ -89,8 +87,6 @@ What are the treatments for Lyme disease?
 
 Lyme disease is treated with antibiotics. The earlier you are treated, the better; it gives you the best chance of fully recovering quickly.
 
- 
-
 After treatment, some patients may still have pain, fatigue, or difficulty thinking that lasts more than 6 months. This is called post-treatment Lyme disease syndrome (PTLDS). Researchers don't know why some people have PTLDS. There is no proven treatment for PTLDS; long-term antibiotics have not been shown to help. However, there are ways to help with the symptoms of PTLDS. If you have been treated for Lyme disease and still feel unwell, contact your health care provider about how to manage your symptoms. Most people do get better with time. But it can take several months before you feel better.
 
 Can Lyme disease be prevented?
@@ -110,7 +106,5 @@ To prevent Lyme disease, you should lower your risk of getting a tick bite:
 - Check yourself, your children, and your pets daily for ticks. Carefully remove any ticks you find.
 
 - Take a shower and wash and dry your clothes at high temperatures after being outdoors
-
- 
 
 Centers for Disease Control and Prevention

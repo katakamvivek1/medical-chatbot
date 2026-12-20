@@ -21,7 +21,7 @@ What causes hypoglycemia?
 
 Hypoglycemia is common in people who have diabetes type 1 or who have diabetes type 2 and take insulin or other diabetes medicines. It can happen:
 
-- As a side effect of insulin or some other medicines that help your pancreas release insulin into your blood. These medicines can lower your blood glucose level. 
+- As a side effect of insulin or some other medicines that help your pancreas release insulin into your blood. These medicines can lower your blood glucose level.
 
 - If you don't eat or drink enough carbohydrates (carbs). Carbs are the main source of glucose for your body.
 
@@ -47,13 +47,11 @@ The symptoms of low blood glucose tend to come on quickly. The symptoms can be d
 
 - Dizziness
 
-- Hunger 
+- Hunger
 
 How is hypoglycemia diagnosed?
 
 If you have diabetes, you'll most likely need to check your blood glucose every day and make sure that it's not too low. You can do this with a blood glucose meter or continuous glucose monitoring (CGM) system.
-
-  
 
 There are also blood tests that providers can use to check if your blood glucose is too low.
 

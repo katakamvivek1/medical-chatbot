@@ -11,7 +11,7 @@ Health statistics are numbers that summarize information related to health. Rese
 
 - Whether a treatment is safe and effective
 
-- How many people were born and died. These are known as vital statistics. 
+- How many people were born and died. These are known as vital statistics.
 
 - How many people have access to and use health care
 

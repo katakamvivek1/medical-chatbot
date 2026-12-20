@@ -9,7 +9,7 @@ Cardiac Catheterization
 
 Cardiac catheterization is a medical procedure used to diagnose and treat some heart conditions. For the procedure, your provider puts a catheter (a long, thin, flexible tube) into a blood vessel in your arm, groin, or neck, and threads it to your heart. The provider can use the catheter to:
 
-- Do a coronary angiography. This involves putting a special type of dye in the catheter, so the dye can flow through your bloodstream to your heart. Then your provider takes x-rays of your heart. The dye allows your provider to see your coronary arteries on the x-ray, and to check for coronary artery disease (CAD). CAD is caused by plaque buildup in the arteries. 
+- Do a coronary angiography. This involves putting a special type of dye in the catheter, so the dye can flow through your bloodstream to your heart. Then your provider takes x-rays of your heart. The dye allows your provider to see your coronary arteries on the x-ray, and to check for coronary artery disease (CAD). CAD is caused by plaque buildup in the arteries.
 
 - Take samples of your blood and heart muscle.
 
@@ -39,13 +39,11 @@ Cardiac MRI
 
 Cardiac MRI (magnetic resonance imaging) is a painless imaging test that uses radio waves, magnets, and a computer to create detailed pictures of your heart. It can help your provider figure out whether you have heart disease, and if so, how severe it is. A cardiac MRI can also help your provider decide the best way to treat heart problems such as:
 
- 
-
 - Congenital heart defects
 
 - Coronary artery disease
 
-- Heart valve problems 
+- Heart valve problems
 
 - Pericarditis
 
@@ -63,19 +61,13 @@ Coronary Angiography
 
 Coronary angiography (angiogram) is a procedure that uses contrast dye and x-ray pictures to look at the insides of your arteries. It can show whether plaque is blocking your arteries and how severe the blockage is. Providers use this procedure to diagnose heart diseases after chest pain, sudden cardiac arrest (SCA), or abnormal results from other heart tests such as an EKG or a stress test.
 
- 
-
 You usually have a cardiac catheterization to inject the dye into your coronary arteries. Then the provider will take special x-rays while the dye is flowing through your coronary arteries. The dye lets your provider study the flow of blood through your heart and blood vessels.
-
- 
 
 Echocardiography
 
 Echocardiography, or echo, is a painless test that uses sound waves to create moving pictures of your heart. The pictures show the size and shape of your heart. They also show how well your heart's chambers and valves are working. Providers use an echo to diagnose many different heart problems, and to check how severe they are.
 
- 
-
-There are several different types of echocardiography. For transthoracic echocardiography (the most common type), a technician applies gel to your chest. The gel helps sound waves reach your heart. The technician moves a transducer (wand-like device) across your chest. The transducer connects to a computer. It transmits ultrasound waves into your chest, and the waves bounce (echo) back. The computer converts the echoes into pictures of your heart. 
+There are several different types of echocardiography. For transthoracic echocardiography (the most common type), a technician applies gel to your chest. The gel helps sound waves reach your heart. The technician moves a transducer (wand-like device) across your chest. The transducer connects to a computer. It transmits ultrasound waves into your chest, and the waves bounce (echo) back. The computer converts the echoes into pictures of your heart.
 
 Electrocardiogram (EKG), (ECG)
 
@@ -83,11 +75,8 @@ An electrocardiogram, also called an ECG or EKG, is a painless test that detects
 
 An EKG may be part of a routine exam to screen for heart disease. Or you may get it to detect and study heart problems such as heart attacks, arrhythmia, and heart failure.
 
- 
-
 For the test, you lie still on a table and a nurse or technician attaches electrodes (patches that have sensors) to the skin on your chest, arms, and legs. Wires connect the electrodes to a machine that records your heart's electrical activity.
 
- 
 Stress Testing
 
 Stress testing looks at how your heart works during physical stress. It can help to diagnose coronary artery disease, and to check how severe it is. It can also check for other problems, including heart valve disease and heart failure.

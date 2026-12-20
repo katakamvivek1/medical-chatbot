@@ -3,11 +3,11 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/muscledisorders.html
 Also called: Myopathies, Myopathy, Rhabdomyolysis
 
-Your muscles help you move and help your body work. Different types of muscles have different jobs. There are many problems that can affect muscles. Muscle disorders can cause weakness, pain or even paralysis. 
+Your muscles help you move and help your body work. Different types of muscles have different jobs. There are many problems that can affect muscles. Muscle disorders can cause weakness, pain or even paralysis.
 
 Causes of muscle disorders include:
 
-- Injury or overuse, such as sprains or strains, cramps or tendinitis 
+- Injury or overuse, such as sprains or strains, cramps or tendinitis
 
 - A genetic disorder, such as muscular dystrophy
 

@@ -7,7 +7,7 @@ MRSA stands for methicillin-resistant Staphylococcus aureus.  It causes a staph 
 
 Infection control is key to stopping MRSA in hospitals. To prevent community-associated MRSA:
 
-- Practice good hygiene	
+- Practice good hygiene
 
 - Keep cuts and scrapes clean and covered with a bandage until healed
 

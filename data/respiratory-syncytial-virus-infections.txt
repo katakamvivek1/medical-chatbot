@@ -5,11 +5,7 @@ Also called: Bronchiolitis, RSV, RSV Infections
 
 What is respiratory syncytial virus (RSV)?
 
- 
-
 Respiratory syncytial virus, or RSV, is a common respiratory virus. It usually causes mild, cold-like symptoms. But it can cause serious lung infections, especially in infants, older adults, and people with serious medical problems.
-
- 
 
 How is respiratory syncytial virus (RSV) spread?
 
@@ -69,7 +65,6 @@ Your health care provider may use many tools to make a diagnosis:
 
 - Tests to check for complications in people with severe infection. The tests may include a chest x-ray and blood and urine tests.
 
- 
 What are the treatments for respiratory syncytial virus (RSV) infections?
 
 There is no specific treatment for RSV infection. Most infections go away on their own in a week or two. Over-the-counter pain relievers can help with the fever and pain. However, do not give aspirin to children. And do not give cough medicine to children under four. It is also important to get enough fluids to prevent dehydration.
@@ -109,10 +104,5 @@ There are also some steps you can take to lower your risk of getting or spreadin
 - Covering coughs and sneezes with a tissue. Then throw away the tissue and wash your hands
 
 - Staying home when sick
-
- 
-
-  
- 
 
 Centers for Disease Control and Prevention

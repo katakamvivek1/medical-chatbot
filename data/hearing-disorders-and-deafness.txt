@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/hearingdisordersanddeafness.html
 Also called: Deafness, Hearing loss, Presbycusis
 
-What are hearing disorders and deafness? 
+What are hearing disorders and deafness?
 
 A hearing disorder is a condition that causes hearing loss. This means you have trouble hearing some or all sounds. Deafness means you have significant hearing loss. The impact of hearing loss can be different for each person. For example, hearing loss can be:
 
@@ -11,21 +11,21 @@ A hearing disorder is a condition that causes hearing loss. This means you have 
 
 - In one or both ears
 
-- Temporary or permanent 
+- Temporary or permanent
 
 There are three main types of hearing loss:
 
-- Conductive hearing loss happens when sound waves cannot pass easily through your outer or middle ear. 
+- Conductive hearing loss happens when sound waves cannot pass easily through your outer or middle ear.
 
-- Sensorineural hearing loss happens when there is damage to your inner ear or the nerve that carries sound signals to the brain. 
+- Sensorineural hearing loss happens when there is damage to your inner ear or the nerve that carries sound signals to the brain.
 
-- Mixed hearing loss is a combination of conductive and sensorineural hearing loss. 
+- Mixed hearing loss is a combination of conductive and sensorineural hearing loss.
 
-Auditory neuropathy spectrum disorder (ANSD) is a type of hearing disorder.  With ANSD, there's a problem with how the inner ear or the hearing nerve sends sound to the brain. You may hear sounds but have trouble understanding speech. 
+Auditory neuropathy spectrum disorder (ANSD) is a type of hearing disorder.  With ANSD, there's a problem with how the inner ear or the hearing nerve sends sound to the brain. You may hear sounds but have trouble understanding speech.
 
 What causes hearing disorders and deafness?
 
-Hearing disorders and deafness can have many causes. These causes can depend on the type of hearing loss involved.  
+Hearing disorders and deafness can have many causes. These causes can depend on the type of hearing loss involved.
 
 The causes of conductive hearing loss include:
 
@@ -39,7 +39,7 @@ The causes of conductive hearing loss include:
 
 - Fluid behind the eardrum.
 
-- Otosclerosis, which causes abnormal bone growth in the middle ear. It may keep one of the small ear bones from moving and make it harder for sound to reach the inner ear. 
+- Otosclerosis, which causes abnormal bone growth in the middle ear. It may keep one of the small ear bones from moving and make it harder for sound to reach the inner ear.
 
 - Too much earwax.
 
@@ -63,9 +63,9 @@ The causes of sensorineural hearing loss include:
 
 Auditory neuropathy may happen if your child has health problems before or during birth or as a newborn. These problems include premature birth (being born too soon), low birth weight, and jaundice. It may also be caused by a genetic disorder.
 
-Who is more likely to develop hearing disorders and deafness? 
+Who is more likely to develop hearing disorders and deafness?
 
-Anyone can develop a hearing disorder, but certain factors may increase your risk. You may have a higher risk if you: 
+Anyone can develop a hearing disorder, but certain factors may increase your risk. You may have a higher risk if you:
 
 - Are an older adult
 
@@ -91,7 +91,7 @@ Symptoms vary depending on the type of hearing disorder and the type and severit
 
 - Turn up the television or radio louder than other people prefer
 
-- Have trouble hearing high-pitched sounds 
+- Have trouble hearing high-pitched sounds
 
 - Hear better in one ear than the other
 
@@ -107,7 +107,7 @@ To find out which hearing disorder is causing your hearing loss, your provider w
 
 You may also have hearing tests to check:
 
-- Whether the hearing loss affects one or both of your ears  
+- Whether the hearing loss affects one or both of your ears
 
 - How well you hear different sounds
 
@@ -121,7 +121,7 @@ Your provider may suggest you see an audiologist, a health professional who spec
 
 What are the treatments for hearing disorders and deafness?
 
-Treatment for hearing disorders and deafness depends on the cause and type of your hearing loss. It may include: 
+Treatment for hearing disorders and deafness depends on the cause and type of your hearing loss. It may include:
 
 - Removing earwax
 
@@ -137,9 +137,9 @@ Treatment for hearing disorders and deafness depends on the cause and type of yo
 
 - Having surgery to correct certain causes of hearing loss
 
-- Using services that help with communication, such as speechreading or learning sign language 
+- Using services that help with communication, such as speechreading or learning sign language
 
-Without treatment, hearing loss may make it harder to communicate and take part in daily activities. You may also feel lonely or cut off from others. 
+Without treatment, hearing loss may make it harder to communicate and take part in daily activities. You may also feel lonely or cut off from others.
 
 Can hearing disorders and deafness be prevented?
 

@@ -7,8 +7,6 @@ What is aplastic anemia?
 
 Aplastic  anemia is a rare but serious blood disorder.  If you have it, your bone marrow doesn't make enough new blood cells. It happens when there is damage to stem cells inside your bone marrow. There are different types of aplastic anemia, including Fanconi anemia.
 
-  
-
 What causes aplastic anemia?
 
 The causes of aplastic anemia can include:
@@ -28,8 +26,6 @@ The causes of aplastic anemia can include:
 - Pregnancy
 
 In many people, the cause is unknown. This is called idiopathic aplastic anemia.
-
- 
 
 What are the symptoms of aplastic anemia?
 
@@ -51,8 +47,6 @@ Aplastic anemia can cause other problems, including frequent infections and blee
 
 If not treated, aplastic anemia can also lead to heart problems such as an arrhythmia (a problem with the rate or rhythm of your heartbeat), an enlarged heart, or heart failure.
 
- 
-
 How is aplastic anemia diagnosed?
 
 To find out if you have aplastic anemia, your doctor will:
@@ -65,11 +59,9 @@ To find out if you have aplastic anemia, your doctor will:
 
 What are the treatments for aplastic anemia?
 
- 
-
 If you have aplastic anemia, your doctor will create a treatment plan for you. The plan will be based on how severe the anemia is and what is causing it. Treatments can include:
 
-- Blood transfusions 
+- Blood transfusions
 
 - Blood and marrow stem cell transplants
 

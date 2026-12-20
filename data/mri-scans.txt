@@ -21,8 +21,6 @@ MRI may be used to look at:
 
 MRI does not use x-rays or other radiation. Because of this, it may be used when repeat imaging is needed.
 
-  
-
 How do you prepare for an MRI scan?
 
 MRI machines use powerful magnets. Metal objects or implants can interfere with the scan and may be unsafe.
@@ -59,12 +57,8 @@ During the scan, you lie on a table that slides inside a large, tunnel-like mach
 
 The scan can take some time, depending on the part of your body being examined. You will need to stay very still during the scan.
 
- 
-
 What should I expect after an MRI scan?
 
 After most MRI scans, you can return to normal activities right away. If you were given medicine to help you relax, someone will need to take you home.
-
- 
 
 A specialist called a radiologist reviews the images and shares them with your provider.

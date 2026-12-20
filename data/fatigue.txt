@@ -12,53 +12,44 @@ What causes fatigue?
 Fatigue itself is not a disease; it's a symptom. It can have many different causes, including pregnancy and various medical problems, treatments, and lifestyle habits such as:
 
 - Medical problems:
-	
 
-		
 - Chronic (long-lasting) diseases such as diabetes, COPD (chronic obstructive pulmonary disease), and heart, liver, kidney and thyroid diseases
-		
+
 - Untreated pain and diseases like fibromyalgia
-		
+
 - Anemia
-		
+
 - Infections
-		
+
 - Parkinson's disease
-		
+
 - Sleep apnea and other sleep disorders
-		
+
 - Recent stroke
-		
+
 - Mental disorders such as depression and anxiety
-	
 
 - Treatments:
-	
 
-		
 - Cancer treatments such as chemotherapy, radiation, and bone marrow transplants
-		
+
 - Recovering from major surgery
-		
+
 - Taking certain medicines, such as antidepressants, antihistamines, and medicines for nausea and pain
-	
 
 - Lifestyle habits:
-	
 
-		
 - Not getting enough sleep
-		
+
 - Staying up too late
-		
+
 - Drinking too much alcohol
-		
+
 - Substance use
-		
+
 - Having too much caffeine (which can keep you from getting a good night's sleep)
-		
+
 - Getting too little or too much exercise
-	
 
 Overwhelming fatigue is part of a disorder called myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS). The fatigue caused by this disorder is different from a tired feeling that goes away after you rest. Instead, the fatigue in ME/CFS lasts a long time, does not get better with rest, and limits your ability to do ordinary daily activities.
 
@@ -76,7 +67,7 @@ You can also make some lifestyle changes to feel less tired:
 
 - Manage stress
 
-- Eat a healthy diet and avoid alcohol 
+- Eat a healthy diet and avoid alcohol
 
 It also may be helpful for you to keep a fatigue diary. This can help you find patterns throughout the day, such as when you feel more tired and when you have more energy. It can also help you plan for activities that may give you more energy.
 

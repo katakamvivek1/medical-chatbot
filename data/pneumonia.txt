@@ -5,15 +5,11 @@ Also called: Bronchopneumonia, Walking Pneumonia
 
 What is pneumonia?
 
- 
-
 Pneumonia is an infection in one or both of your lungs. It causes the air sacs of your lungs to fill up with fluid or pus. Pneumonia can range from mild to severe, depending on what caused it, your age, and your overall health.
 
 What causes pneumonia?
 
 Bacterial, viral, and fungal infections can cause pneumonia.
-
- 
 
 Bacteria are the most common cause. Bacterial pneumonia can occur on its own. It can also develop after you've had certain viral infections such as a cold or the flu. Several different types of bacteria can cause pneumonia, including:
 
@@ -37,13 +33,13 @@ Viruses that infect the respiratory tract may cause pneumonia. Viral pneumonia i
 
 Fungal pneumonia is more common in people who have chronic health problems or weakened immune systems. Some of the types include:
 
-- Pneumocystis pneumonia (PCP) 
+- Pneumocystis pneumonia (PCP)
 
 - Valley fever (Coccidioidomycosis)
 
 - Histoplasmosis
 
-- Cryptococcal pneumonia 
+- Cryptococcal pneumonia
 
 Aspiration can also cause pneumonia. It can happen when you aspirate (accidentally breathe in) food or fluid into the lungs. If you are not able to cough out the food or fluid, it may cause an infection.
 
@@ -117,19 +113,17 @@ To find out if you have pneumonia, your health care provider:
 
 - May order various tests, such as:
 
-			
 - A chest x-ray
-			
+
 - Blood tests such as a complete blood count (CBC) to see if your immune system is actively fighting an infection
-			
+
 - A blood culture to find out whether you have a bacterial infection that has spread to your bloodstream
-		
 
 If you are in the hospital, have serious symptoms, are older, or have other health problems, you may also have more tests, such as:
 
 - Sputum test, which checks for bacteria in a sample of your sputum (mucus that is brought up from the lungs by coughing).
 
-- Chest CT scan to see how much of your lungs are affected. It may also show if you have complications such as lung abscesses or pleural effusions (a buildup of fluid in the pleural space).  
+- Chest CT scan to see how much of your lungs are affected. It may also show if you have complications such as lung abscesses or pleural effusions (a buildup of fluid in the pleural space).
 
 - Pleural fluid culture, which checks for bacteria in a fluid sample that was taken from the pleural space.
 

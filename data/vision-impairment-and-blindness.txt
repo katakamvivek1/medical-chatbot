@@ -7,27 +7,21 @@ What is vision impairment?
 
 Vision impairment is the loss of vision. It includes blindness, which means that you have lost all or most of your sight. It also includes low vision, which means you have some vision, but the vision loss makes it hard to do everyday activities. You may have trouble reading, shopping, cooking, writing, and watching TV. Low vision can't be fixed with glasses, contact lenses, medicine, or surgery.
 
- 
-
 What causes vision impairment?
 
 Aging doesn't cause vision loss on its own. But many diseases that are more common in older adults can cause it. The leading causes of low vision and blindness in the United States are age-related eye diseases such as macular degeneration, cataracts, and glaucoma. Other eye disorders, eye injuries, and birth defects can also cause vision loss.
-
- 
 
 How is vision impairment diagnosed?
 
 Vision impairment is diagnosed with a dilated eye exam. Early warning signs of a vision problem can include not being able to see well enough to:
 
- 
+- Do everyday tasks like reading and driving
 
-- Do everyday tasks like reading and driving 
+- Recognize people's faces
 
-- Recognize people's faces  
+- Tell the difference between colors
 
-- Tell the difference between colors 
-
-- See the television or computer screen clearly 
+- See the television or computer screen clearly
 
 You can have these symptoms even though you are wearing glasses or contacts.
 
@@ -57,7 +51,7 @@ Vision rehabilitation teaches you how to live with your vision loss. It may incl
 
 - Helping you set up your home so you can move around more easily
 
-- Employment and job training 
+- Employment and job training
 
 - Assistive devices, like lighting and reading stands
 
@@ -73,7 +67,7 @@ If you have some vision:
 
 - Telescopic glasses or monoculars for seeing distance
 
-- Large print books 
+- Large print books
 
 - Clocks with larger numbers
 
@@ -82,8 +76,6 @@ If you have some vision:
 - Anti-glare sunglasses or glare shields
 
 If you have no vision (blindness):
-
- 
 
 - Devices like text-reading software and braille books
 
@@ -95,17 +87,14 @@ You can help take care of your vision by:
 
 - Wearing sunglasses and protective eyewear to protect your eyes
 
-- Making lifestyle changes to lower your risk of health conditions that can cause vision problems: 
-	
+- Making lifestyle changes to lower your risk of health conditions that can cause vision problems:
 
-		
 - Getting regular physical activity
-		
+
 - Staying at a healthy weight
-		
+
 - Quitting smoking (or not starting)
-		
+
 - Eating a healthy diet
-	
 
 NIH: National Eye Institute

@@ -2,7 +2,7 @@ Suicide
 Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/suicide.html
 
-What is suicide? 
+What is suicide?
 
 Suicide is the taking of one's own life. It is a death that happens when someone harms themselves because they want to end their life. A suicide attempt is when someone harms themselves to try to end their life, but they do not die.
 
@@ -85,29 +85,18 @@ If you or someone you know has the warning signs for suicide, get help right awa
 - Be there with them. Listen carefully and find out what they are thinking and feeling.
 
 - Help them connect to resources that can help them, such as through:
-		
 
-			
 - Calling or texting the 988 Suicide & Crisis Lifeline at 988.
-                        
+
 - Chatting through Lifeline Chat.
-			
-- For veterans, reaching the Veterans Crisis Line by: 
-                              
 
-                              
+- For veterans, reaching the Veterans Crisis Line by:
+
 - Calling 988 and then pressing 1.
-                              
+
 - Texting to 838255.
-                              
+
 - Chatting with them.
-                              
-
- 
-                                            
-		
-
-		
 
 - Stay connected. Staying in touch after a crisis can make a difference.
 

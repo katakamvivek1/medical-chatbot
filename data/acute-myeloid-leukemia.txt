@@ -17,13 +17,9 @@ When you have leukemia, your bone marrow makes large numbers of abnormal cells. 
 
 What is acute myeloid leukemia (AML)?
 
- 
-
 Acute myeloid leukemia (AML) is a type of acute leukemia. "Acute" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.
 
 There are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells.
-
- 
 
 What causes acute myeloid leukemia (AML)?
 
@@ -94,7 +90,7 @@ Treatments for AML include:
 Which treatment you get often depends on which subtype of AML you have.
 Treatment is usually done in two phases:
 
-- The goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared. 
+- The goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared.
 
 - The second phase is known as post-remission therapy. Its goal is to prevent a relapse (return) of the cancer. It involves killing any remaining leukemia cells that may not be active but could begin to regrow.
 

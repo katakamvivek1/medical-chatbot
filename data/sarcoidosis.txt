@@ -2,7 +2,7 @@ Sarcoidosis
 Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/sarcoidosis.html
 
-What is sarcoidosis? 
+What is sarcoidosis?
 
 Sarcoidosis is a condition in which groups of cells in your immune system form small, red, and swollen (inflamed) lumps. These lumps are called granulomas. They can form in any organ in the body. But they most commonly affect the lungs and lymph nodes in the chest. Over time, sarcoidosis can cause permanent scarring of organs.
 
@@ -61,19 +61,16 @@ The symptoms of sarcoidosis in other parts of the body can include:
 - Jaundice, which can make your eyes or skin yellow
 
 - Nervous system problems, such as:
-  
 
-  
 - Headache
-  
+
 - Dizziness
-  
+
 - Vision problems
-  
+
 - Seizures
-  
+
 - Numbness or tingling
-  
 
 - Heart palpitations or an irregular heartbeat (arrhythmia)
 
@@ -116,30 +113,24 @@ There is no single test that can diagnose sarcoidosis, and its symptoms can be s
 - Will ask about your medical history, including your symptoms, lifestyle, and any other health conditions you may have.
 
 - Will do a physical exam, which may include:
-  
 
-  
 - Checking your temperature
-  
+
 - Checking to see if your lymph nodes, spleen, or liver are swollen
-  
+
 - Listening to your chest with a stethoscope as you breathe in and out
-  
+
 - Looking for rashes or sores on your body, such as scalp and lower legs
-  
 
 - Will likely order various tests, such as:
-  
 
-  
 - Chest x-rays
-  
+
 - A biopsy of the skin, lymph nodes, lungs, or other affected organs
-  
+
 - Blood tests to check your blood counts, hormone levels, and how well your kidneys are working
-  
+
 - Other imaging tests
-  
 
 If you are diagnosed with sarcoidosis, your provider may order other tests to look at how sarcoidosis is affecting the body.
 

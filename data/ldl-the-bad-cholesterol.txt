@@ -7,7 +7,6 @@ What is cholesterol?
 
 Cholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your liver makes cholesterol, and it is also in some foods, such as meat and dairy products. Your body needs some cholesterol to work properly. But having too much cholesterol in your blood raises your risk of coronary artery disease.
 
- 
 What are LDL and HDL?
 
 LDL and HDL are two types of lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so they can move through the blood. LDL and HDL have different purposes:
@@ -16,16 +15,11 @@ LDL and HDL are two types of lipoproteins. They are a combination of fat (lipid)
 
 - HDL stands for high-density lipoproteins. It is sometimes called the "good" cholesterol because it carries cholesterol from other parts of your body back to your liver. Your liver then removes the cholesterol from your body.
 
-  
 How can a high LDL level raise my risk of coronary artery disease and other diseases?
 
 If you have a high LDL level, this means that you have too much LDL cholesterol in your blood. This extra LDL, along with other substances, forms plaque. The plaque builds up in your arteries; this is a condition called atherosclerosis.
 
- 
-
 Coronary artery disease happens when the plaque buildup is in the arteries of your heart. It causes the arteries to become hardened and narrowed, which slows down or blocks the blood flow to your heart. Because your blood carries oxygen to your heart, this means that your heart may not be able to get enough oxygen. This can cause angina (chest pain), or if the blood flow is completely blocked, a heart attack.
-
-  
 
 How do I know what my LDL level is?
 
@@ -57,7 +51,7 @@ Things that can affect your LDL level include:
 
 - Diet. Saturated fat and cholesterol in the food you eat make your LDL level rise
 
-- Weight. Being overweight tends to raise your LDL level, lower your HDL level, and increase your total cholesterol level 
+- Weight. Being overweight tends to raise your LDL level, lower your HDL level, and increase your total cholesterol level
 
 - Physical Activity. A lack of physical activity can lead to weight gain, which can raise your LDL level
 
@@ -65,7 +59,7 @@ Things that can affect your LDL level include:
 
 - Age and Sex. As women and men get older, their cholesterol levels rise. Before the age of menopause, women have lower total cholesterol levels than men of the same age. After the age of menopause, women's LDL levels tend to rise.
 
-- Genetics. Your genes partly determine how much cholesterol your body makes. High cholesterol can run in families. For example, familial hypercholesterolemia (FH) is an inherited form of high blood cholesterol.  
+- Genetics. Your genes partly determine how much cholesterol your body makes. High cholesterol can run in families. For example, familial hypercholesterolemia (FH) is an inherited form of high blood cholesterol.
 
 - Medicines. Certain medicines, including steroids, some blood pressure medicines, and HIV medicines, can raise your LDL level.
 
@@ -77,34 +71,12 @@ What should my LDL level be?
 
 With LDL cholesterol, lower numbers are better, because a high LDL level can raise your risk for coronary artery disease and related problems. The general ranges for healthy adults are:
 
-    
-       
-        LDL (Bad) Cholesterol Level
-        LDL Cholesterol Category
-      
-    
-    
-      
-        Less than 100 mg/dL
-        Optimal
-      
-      
-        100-129 mg/dL
-        Near optimal/above optimal
-      
-      
-        130-159 mg/dL
-        Borderline high
-      
-      
-        160-189 mg/dL
-        High
-      
-      
-        190 mg/dL and above
-        Very High
-      
-    
+LDL (Bad) Cholesterol Level | LDL Cholesterol Category
+Less than 100 mg/dL | Optimal
+100-129 mg/dL | Near optimal/above optimal
+130-159 mg/dL | Borderline high
+160-189 mg/dL | High
+190 mg/dL and above | Very High
 
 If you have coronary artery disease or are at high risk for it, your health care provider may have different goals for your LDL level.
 

@@ -4,15 +4,15 @@ URL: https://medlineplus.gov/overactivebladder.html
 
 What is overactive bladder (OAB)?
 
-Overactive bladder (OAB) is a group of symptoms that includes a sudden, uncontrollable need to urinate (pee). You may also need to urinate often, wake up at night to urinate, or leak urine before reaching the bathroom. 
+Overactive bladder (OAB) is a group of symptoms that includes a sudden, uncontrollable need to urinate (pee). You may also need to urinate often, wake up at night to urinate, or leak urine before reaching the bathroom.
 
 OAB is common, especially in older adults. But it's not a normal part of aging, and treatment can help.
 
 What causes overactive bladder (OAB)?
 
-OAB can happen when your bladder is too sensitive or its muscles contract at the wrong time. Often the cause of OAB is unknown. 
+OAB can happen when your bladder is too sensitive or its muscles contract at the wrong time. Often the cause of OAB is unknown.
 
-Certain health conditions, medicines, and habits can cause similar symptoms or make OAB worse. These may include: 
+Certain health conditions, medicines, and habits can cause similar symptoms or make OAB worse. These may include:
 
 - Problems with the nerves that control your bladder
 
@@ -26,11 +26,11 @@ Certain health conditions, medicines, and habits can cause similar symptoms or m
 
 - Certain medicines
 
-- A urinary tract infection (UTI) or bladder stones 
+- A urinary tract infection (UTI) or bladder stones
 
 Who is more likely to develop overactive bladder (OAB)?
 
-OAB can affect anyone, but your risk increases with age. You are also more likely to develop OAB if you: 
+OAB can affect anyone, but your risk increases with age. You are also more likely to develop OAB if you:
 
 - Have obesity
 
@@ -42,7 +42,7 @@ OAB can affect anyone, but your risk increases with age. You are also more likel
 
 - Have gone through menopause
 
-What are the symptoms of overactive bladder (OAB)? 
+What are the symptoms of overactive bladder (OAB)?
 
 The main symptom is a sudden, strong need to urinate right away. You may also:
 
@@ -52,15 +52,15 @@ The main symptom is a sudden, strong need to urinate right away. You may also:
 
 - Leak urine after feeling a sudden urge to go
 
-Talk with your health care provider if your symptoms bother you or get in the way of your daily life. See your provider right away if you have blood in your urine, pain when you urinate, or trouble emptying your bladder. 
+Talk with your health care provider if your symptoms bother you or get in the way of your daily life. See your provider right away if you have blood in your urine, pain when you urinate, or trouble emptying your bladder.
 
 How is overactive bladder (OAB) diagnosed?
 
-To find out if you have OAB, your provider will ask about your symptoms, health history, do a physical exam, and test your urine. You may also be asked to keep a bladder diary for a few days. In the diary, you write down what and how much you drink, when you urinate, and when you leak urine. 
+To find out if you have OAB, your provider will ask about your symptoms, health history, do a physical exam, and test your urine. You may also be asked to keep a bladder diary for a few days. In the diary, you write down what and how much you drink, when you urinate, and when you leak urine.
 
 If your diagnosis is unclear, or you have other symptoms, your provider may recommend additional tests, such as:
 
-- A test to see how much urine stays in your bladder after you urinate 
+- A test to see how much urine stays in your bladder after you urinate
 
 - Urodynamic testing to see how well your bladder holds and releases urine
 
@@ -90,7 +90,7 @@ If these treatments don't help, your provider may suggest:
 
 - Nerve stimulation, which uses mild electrical pulses to change how the nerves that control your bladder work
 
-In rare cases, you may need surgery. 
+In rare cases, you may need surgery.
 
 Sugarless gum or hard candy can help with dry mouth, and eye drops can help with dry eyes. Pads and absorbent underwear can help with leaks while you find a treatment that works for you.
 
@@ -108,6 +108,6 @@ You can't always prevent OAB, but you may help reduce symptoms by:
 
 - Managing health conditions such as diabetes
 
-- Quitting smoking (or not starting) 
+- Quitting smoking (or not starting)
 
 NIH: National Institute of Diabetes and Digestive and Kidney Diseases

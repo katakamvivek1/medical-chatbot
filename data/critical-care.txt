@@ -55,7 +55,7 @@ In a critical care unit, health care providers use lots of different equipment, 
 
 - Tracheostomy tubes, which are breathing tubes. The tube is placed in a surgically made hole that goes through the front of the neck and into the windpipe.
 
-- Ventilators (breathing machines), which move air in and out of your lungs. This is for people who have respiratory failure. 
+- Ventilators (breathing machines), which move air in and out of your lungs. This is for people who have respiratory failure.
 
 These machines can help keep you alive, but many of them can also raise your risk of infection.
 

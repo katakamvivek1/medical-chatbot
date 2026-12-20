@@ -12,8 +12,6 @@ Sunlight travels to earth as a mixture of both visible and invisible rays. Some 
 
 There are three types of UV rays. Two of them, UVA and UVB, can reach the earth's surface and affect your skin. Using a tanning bed also exposes you to UVA and UVB.
 
- 
-
 UVB rays can cause sunburn. UVA rays can travel more deeply into the skin than UVB rays. When your skin is exposed to UVA, it tries to protect itself from further damage. It does this by making more melanin, which is the skin pigment that makes your skin darker. That's what gives you a tan. This means that your tan is a sign of skin damage.
 
 What are the health risks of tanning?
@@ -22,7 +20,7 @@ Since tanning means overexposure to UV rays, it can damage your skin and cause h
 
 - Premature skin aging, which can cause your skin to become thickened, leathery, and wrinkled. You may also have dark spots on your skin. These happen because long-term exposure to UV rays makes your skin less elastic. The more sun exposure you have, the earlier your skin ages.
 
-- Skin cancers, including melanoma. This can happen because the UV light damages the DNA of your skin cells and interferes with your body's ability to fight the cancer. 
+- Skin cancers, including melanoma. This can happen because the UV light damages the DNA of your skin cells and interferes with your body's ability to fight the cancer.
 
 - Actinic keratosis, a thick, scaly patch of skin that usually forms on areas exposed to the sun, such as the face, scalp, back of the hands, or chest. It can eventually become cancerous.
 
@@ -47,8 +45,6 @@ It is also important to check your skin once a month. If you do see any new or c
 Isn't indoor tanning safer than tanning in the sun?
 
 Indoor tanning is not better than tanning in the sun; it also exposes you to UV rays and damages your skin. Tanning beds use UVA light, so they expose you to a higher concentration of UVA rays than you would get by tanning in the sun. Tanning lights also expose you to some UVB rays.
-
- 
 
 Some people think that getting a "base tan" in a tanning salon can protect you when you go in the sun. But a "base tan" causes damage to your skin and will not prevent you from getting sunburn when you go outside.
 

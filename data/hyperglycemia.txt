@@ -11,13 +11,11 @@ For people with diabetes, your body doesn't make enough insulin, can't use it as
 
 What is hyperglycemia?
 
-Hyperglycemia means high blood glucose. It most often affects people who have diabetes. When you have diabetes, your body doesn't make enough insulin or can't use it the right way. Too much glucose stays in your blood and doesn't reach your cells.  
+Hyperglycemia means high blood glucose. It most often affects people who have diabetes. When you have diabetes, your body doesn't make enough insulin or can't use it the right way. Too much glucose stays in your blood and doesn't reach your cells.
 
 What causes hyperglycemia?
 
 A key part of managing diabetes is controlling your blood glucose levels. To do this, you need to follow a diabetes meal plan and get regular physical activity. You might also need to take diabetes medicines. You have to balance all of these to keep your blood glucose at the right levels. But if you eat too much food or the wrong foods, don't take your medicines correctly, or don't get physical activity, you can get hyperglycemia. It can also happen if you are stressed or sick.
-
-    
 
 Less commonly, people who don't have diabetes can also get hyperglycemia. It can be caused by conditions that can affect insulin or glucose levels in your blood. They include problems with your pancreas or adrenal glands, certain medicines, and severe illnesses.
 
@@ -62,8 +60,6 @@ If you have an an at-home test for ketones, check your ketone level every 4 to 6
 How is hyperglycemia diagnosed?
 
 If you have diabetes, you'll most likely need to check your blood glucose every day and make sure that it's not too high. You can do this with a blood glucose meter or continuous glucose monitoring (CGM) system.
-
- 
 
 There are also blood tests that providers can use to check if your blood glucose is too high.
 

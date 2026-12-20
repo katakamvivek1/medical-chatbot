@@ -3,7 +3,7 @@ Source: MedlinePlus, U.S. National Library of Medicine
 URL: https://medlineplus.gov/trachealdisorders.html
 Also called: Tracheostomy, Windpipe Disorders, Windpipe disorders
 
-Your trachea, or windpipe, is one part of your airway system. Airways are pipes that carry oxygen-rich air to your lungs. They also carry carbon dioxide, a waste gas, out of your lungs. 
+Your trachea, or windpipe, is one part of your airway system. Airways are pipes that carry oxygen-rich air to your lungs. They also carry carbon dioxide, a waste gas, out of your lungs.
 
 When you inhale, air travels from your nose, through your larynx, and down your windpipe. The windpipe splits into two bronchi that enter your lungs.
 
