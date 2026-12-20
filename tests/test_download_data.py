@@ -81,3 +81,13 @@ def test_save_topics_writes_files_and_removes_only_old_medlineplus_files(tmp_pat
 
 def test_file_name_is_safe_for_any_title():
     assert file_name("Alzheimer's Disease") == "alzheimer-s-disease.txt"
+
+
+def test_tables_become_one_line_per_row():
+    raw = (
+        "<p>Categories:</p><table>\n <tr>\n  <th>\n Category\n </th><th> Systolic </th></tr>\n"
+        " <tr><td>\n Normal\n</td>\n<td> Less than 120 </td></tr>\n</table><p>After.</p>"
+    )
+    assert html_to_text(raw) == (
+        "Categories:\n\nCategory | Systolic\nNormal | Less than 120\n\nAfter."
+    )

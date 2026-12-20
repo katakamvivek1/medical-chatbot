@@ -17,7 +17,7 @@ Retrieval-Augmented Generation (RAG). Built with Flask, LangChain and a vector d
 ## Knowledge base: every MedlinePlus health topic
 The bot answers from the English health-topic summaries of
 [MedlinePlus](https://medlineplus.gov/), the U.S. National Library of Medicine's
-consumer health site: about 1,000 topics covering diseases, conditions, tests and
+consumer health site: 1,017 topics (December 2026) covering diseases, conditions, tests and
 wellness (for example leukemia, asthma, diabetes, migraine, kidney tests, vitamin D).
 Each topic is one file in `data/`.
 

@@ -45,14 +45,27 @@ BLOOD_PRESSURE_TABLE = """Blood pressure categories:
 - Hypertensive Crisis (dangerously high blood pressure - seek medical care right away): systolic higher than 180 and diastolic higher than 120"""
 
 
+def table_to_text(match: re.Match) -> str:
+    """Turn an HTML table into one line per row: "Normal | Less than 120 | and | Less than 80"."""
+    rows = []
+    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", match.group(0), flags=re.S | re.I):
+        cells = re.findall(r"<t[dh]\b[^>]*>(.*?)</t[dh]>", row, flags=re.S | re.I)
+        cells = [" ".join(re.sub(r"<[^>]+>", " ", c).split()) for c in cells]
+        if any(cells):
+            rows.append(" | ".join(cells))
+    return "\n\n" + "\n".join(rows) + "\n\n"
+
+
 def html_to_text(raw: str) -> str:
     """Turn the HTML summary into plain text with line breaks."""
+    text = re.sub(r"<table\b.*?</table>", table_to_text, raw, flags=re.S | re.I)
     # Headings arrive as bare text right before <p>, so <p> needs a break too.
-    text = re.sub(r"</?p\b[^>]*>|<br\s*/?>|</h\d>|</?[uo]l\b[^>]*>", "\n\n", raw)
+    text = re.sub(r"</?p\b[^>]*>|<br\s*/?>|</h\d>|</?[uo]l\b[^>]*>", "\n\n", text)
     text = re.sub(r"<li>", "\n- ", text)
     text = re.sub(r"<[^>]+>", "", text)          # remove remaining tags
     text = html.unescape(text)                   # &amp; -> &
     text = text.replace(FLAT_BLOOD_PRESSURE_TABLE, BLOOD_PRESSURE_TABLE)
+    text = "\n".join(line.strip() for line in text.split("\n"))  # no stray spaces
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
