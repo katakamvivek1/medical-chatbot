@@ -2,17 +2,15 @@
 The chatbot "brain".
 
 Day 3: real RAG.
-    question -> vector store finds the closest chunks
+    question -> retriever finds the closest chunks (src/retriever.py)
              -> Gemini writes the answer using only those chunks.
 Day 5: if the user uploaded a report, its text is added to the prompt.
+Now: the retriever searches every MedlinePlus health topic, not just 10.
 """
 
 from typing import Callable
 
-from dotenv import load_dotenv
-from google import genai
-
-from src.vector_store import VectorStore
+from src.retriever import Retriever
 
 CHAT_MODEL = "gemini-3.1-flash-lite"
 TOP_K = 4          # how many chunks to give the model
@@ -67,22 +65,26 @@ _store = None  # loaded once, then reused for every question
 
 def generate(prompt: str) -> str:
     """Send the prompt to Gemini and return its answer."""
+    from dotenv import load_dotenv
+    from google import genai
+
     load_dotenv()
     client = genai.Client()  # reads GOOGLE_API_KEY from the environment
     response = client.models.generate_content(model=CHAT_MODEL, contents=prompt)
     return response.text.strip()
 
 
-def get_store() -> VectorStore:
+def get_store() -> Retriever:
+    """Build the retriever on the first question, then reuse it."""
     global _store
     if _store is None:
-        _store = VectorStore.load()
+        _store = Retriever.from_data()
     return _store
 
 
 def get_answer(
     message: str,
-    store: VectorStore | None = None,
+    store=None,  # anything with .search(question, k): a Retriever or a VectorStore
     llm: Generator = generate,
     report_text: str = "",
 ) -> dict:
@@ -96,15 +98,16 @@ def get_answer(
     try:
         store = store or get_store()
         hits = [(c, s) for c, s in store.search(message, k=TOP_K) if s >= MIN_SCORE]
-    except FileNotFoundError as error:
+    except (FileNotFoundError, ValueError) as error:
         if not report_text:
             return {"answer": f"Setup problem: {error}\n\n{DISCLAIMER}", "sources": []}
         hits = []  # we can still answer from the report alone
 
     if not hits and not report_text:
         return {
-            "answer": "I couldn't find that in my medical sources. Try asking about "
-                      f"diabetes, blood pressure, anemia or thyroid.\n\n{DISCLAIMER}",
+            "answer": "I couldn't find that in my medical sources. Try asking about a "
+                      "health condition or test by name, like asthma, leukemia or a "
+                      f"blood count test.\n\n{DISCLAIMER}",
             "sources": [],
         }
 

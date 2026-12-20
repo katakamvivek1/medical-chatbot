@@ -1,36 +1,30 @@
 """
-Download trusted health-topic summaries from MedlinePlus into data/.
+Download every MedlinePlus health topic into data/ (one .txt file per topic).
 
 MedlinePlus is run by the US National Library of Medicine (NLM).
-We use its official free search service, so no scraping and no API key.
+NLM publishes all its health topics as one free XML file, updated
+Tuesday to Saturday and listed on https://medlineplus.gov/xml.html.
+So there is no scraping and no API key: we read that list, take the
+newest file, and save the English summary of each topic.
 
 Run it (from the project folder):  python scripts/download_data.py
+On GitHub it runs from the "Update MedlinePlus data" workflow.
 """
 
 import html
 import re
-import time
-import urllib.parse
+import shutil
+import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-API_URL = "https://wsearch.nlm.nih.gov/ws/query"
-
-# Topics that often appear in medical reports. Add more any time.
-TOPICS = [
-    "Diabetes",
-    "High Blood Pressure",
-    "Anemia",
-    "Hypothyroidism",
-    "Hyperthyroidism",
-    "Cholesterol",
-    "Blood Count Tests",
-    "Liver Diseases",
-    "Kidney Tests",
-    "Vitamin D",
-]
+XML_PAGE = "https://medlineplus.gov/xml.html"
+XML_BASE = "https://medlineplus.gov/xml/"
+USER_AGENT = "medical-chatbot-student-project"
+SOURCE_LINE = "Source: MedlinePlus, U.S. National Library of Medicine"
+MIN_TOPICS = 500  # fewer than this means the download went wrong, so keep the old data
 
 # MedlinePlus sends this table with its cells already stuck together, so row
 # breaks can't be worked out from the text. The values below are unchanged.
@@ -63,48 +57,95 @@ def html_to_text(raw: str) -> str:
     return text.strip()
 
 
-def fetch_topic(topic: str) -> dict | None:
-    """Search MedlinePlus and return the best matching topic page."""
-    query = urllib.parse.urlencode({"db": "healthTopics", "term": topic, "retmax": 10})
-    request = urllib.request.Request(
-        f"{API_URL}?{query}", headers={"User-Agent": "medical-chatbot-student-project"}
-    )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        root = ET.fromstring(response.read())
+def latest_xml_url(page_html: str) -> str:
+    """Find the newest full health-topics file named on the MedlinePlus XML page.
 
-    results = []
-    for doc in root.iter("document"):
-        fields = {c.get("name"): c.text or "" for c in doc.findall("content")}
-        title = html_to_text(fields.get("title", ""))
-        summary = fields.get("FullSummary", "")
-        if title and summary:
-            results.append({"title": title, "url": doc.get("url"), "summary": html_to_text(summary)})
+    The files are called mplus_topics_YYYY-MM-DD.xml, so the newest date wins.
+    """
+    dates = re.findall(r"mplus_topics_(\d{4}-\d{2}-\d{2})\.xml", page_html)
+    if not dates:
+        raise ValueError("No health-topics XML file is listed on the MedlinePlus page")
+    return f"{XML_BASE}mplus_topics_{max(dates)}.xml"
 
-    # Prefer the exact topic name, otherwise take the top result.
-    for result in results:
-        if result["title"].lower() == topic.lower():
-            return result
-    return results[0] if results else None
+
+def parse_topics(xml_file) -> list[dict]:
+    """Read the XML file (a path or an open file) and return the English topics.
+
+    Each topic is {"title", "url", "also_called", "summary"}.
+    iterparse reads one topic at a time, so the big file never sits in memory.
+    """
+    topics = []
+    for _, elem in ET.iterparse(xml_file, events=("end",)):
+        if elem.tag != "health-topic":
+            continue
+        if elem.get("language") == "English":
+            title = elem.get("title", "").strip()
+            # also-called = other names; see-reference = names that point here
+            names = {e.text.strip() for e in elem
+                     if e.tag in ("also-called", "see-reference") and e.text}
+            summary = html_to_text(elem.findtext("full-summary") or "")
+            if title and summary:
+                topics.append({
+                    "title": title,
+                    "url": elem.get("url", ""),
+                    "also_called": sorted(names - {title}),
+                    "summary": summary,
+                })
+        elem.clear()  # free the memory used by this topic
+    return topics
+
+
+def file_name(title: str) -> str:
+    """'High Blood Pressure' -> 'high-blood-pressure.txt'"""
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-") + ".txt"
+
+
+def topic_text(topic: dict) -> str:
+    """The text saved for one topic: title, source, link, other names, summary."""
+    lines = [topic["title"], SOURCE_LINE, f"URL: {topic['url']}"]
+    if topic["also_called"]:
+        lines.append("Also called: " + ", ".join(topic["also_called"]))
+    return "\n".join(lines) + f"\n\n{topic['summary']}\n"
+
+
+def save_topics(topics: list[dict], data_dir: Path = DATA_DIR) -> int:
+    """Write one file per topic and delete MedlinePlus files for topics that are gone.
+
+    Files you added yourself (PDFs, your own .txt) are left alone.
+    Returns how many topic files were written.
+    """
+    data_dir.mkdir(exist_ok=True)
+    written = set()
+    for topic in topics:
+        name = file_name(topic["title"])
+        if name in written:  # two titles that make the same file name
+            continue
+        (data_dir / name).write_text(topic_text(topic), encoding="utf-8")
+        written.add(name)
+
+    for path in data_dir.glob("*.txt"):
+        if path.name not in written and SOURCE_LINE in path.read_text(encoding="utf-8")[:300]:
+            path.unlink()
+    return len(written)
 
 
 def main() -> None:
-    DATA_DIR.mkdir(exist_ok=True)
-    for topic in TOPICS:
-        result = fetch_topic(topic)
-        if result is None:
-            print(f"  skipped: {topic} (no result)")
-            continue
-        file_name = re.sub(r"[^a-z0-9]+", "-", result["title"].lower()).strip("-") + ".txt"
-        content = (
-            f"{result['title']}\n"
-            f"Source: MedlinePlus, U.S. National Library of Medicine\n"
-            f"URL: {result['url']}\n\n"
-            f"{result['summary']}\n"
-        )
-        (DATA_DIR / file_name).write_text(content, encoding="utf-8")
-        print(f"  saved: data/{file_name} ({len(content)} characters)")
-        time.sleep(1)  # be polite to the free service
-    print("Done.")
+    request = urllib.request.Request(XML_PAGE, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        url = latest_xml_url(response.read().decode("utf-8", errors="ignore"))
+
+    print(f"Downloading {url} ...")
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with tempfile.TemporaryFile() as xml_file:
+        with urllib.request.urlopen(request, timeout=300) as response:
+            shutil.copyfileobj(response, xml_file)
+        xml_file.seek(0)
+        topics = parse_topics(xml_file)
+
+    if len(topics) < MIN_TOPICS:
+        raise SystemExit(f"Only {len(topics)} topics found, so data/ was not changed.")
+    count = save_topics(topics)
+    print(f"Saved {count} health topics to {DATA_DIR}")
 
 
 if __name__ == "__main__":

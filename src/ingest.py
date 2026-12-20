@@ -124,6 +124,20 @@ def split_documents(
     return chunks
 
 
+def topic_name(source: str) -> str:
+    """'acute-myeloid-leukemia.txt' -> 'acute myeloid leukemia'"""
+    return Path(source).stem.replace("-", " ").replace("_", " ")
+
+
+def embedding_text(chunk: Chunk) -> str:
+    """The text we embed and search for a chunk: its topic name, then the chunk.
+
+    Only the first chunk of a file contains the topic's title, so adding the
+    name to every chunk tells search what "Treatment includes..." is about.
+    """
+    return f"Topic: {topic_name(chunk.source)}\n{chunk.text}"
+
+
 def main() -> None:
     docs = load_documents()
     chunks = split_documents(docs)
